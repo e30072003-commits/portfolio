@@ -155,9 +155,26 @@ ribbon.addEventListener('focusin',e=>{const card=e.target.closest('.project-wind
 ribbon.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();go(e.key==='ArrowRight'?1:-1)}});
 $('#previous').addEventListener('click',()=>go(-1));$('#next').addEventListener('click',()=>go(1));$('#open-selected').addEventListener('click',()=>openCase(items[selected].id));
 
+const narrowGallery=matchMedia('(max-width: 700px)');
 function setImage(i){
-  imageIndex=mod(i,current.images.length);const im=current.images[imageIndex],el=$('#case-image');el.src=im.src;el.alt=im.alt;$('#case-caption').textContent=im.caption||im.alt;el.width=im.width;el.height=im.height;$('#full-image').href=im.src;$('.case-image-wrap').classList.toggle('is-portrait',im.height>im.width*1.25);$('#image-counter').textContent=`${imageIndex+1} / ${current.images.length}`;$$('#thumbnails button').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===imageIndex)));$('#image-previous').disabled=$('#image-next').disabled=current.images.length<2;
+  imageIndex=mod(i,current.images.length);
+  const image=current.images[imageIndex];
+  const media=(narrowGallery.matches && image.mobile) || image;
+  const element=$('#case-image');
+  element.src=media.src;
+  element.alt=image.alt;
+  element.width=media.width;
+  element.height=media.height;
+  $('#full-image').href=media.src;
+  $('#case-caption').textContent=image.caption||image.alt;
+  const wrap=$('.case-image-wrap');
+  wrap.classList.toggle('is-portrait',media.height>media.width*1.25);
+  wrap.classList.toggle('is-responsive-site',Boolean(image.mobile));
+  $('#image-counter').textContent=`${imageIndex+1} / ${current.images.length}`;
+  $$('#thumbnails button').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===imageIndex)));
+  $('#image-previous').disabled=$('#image-next').disabled=current.images.length<2;
 }
+narrowGallery.addEventListener('change',()=>{if(dialog.open && current)setImage(imageIndex)});
 function setVideo(i){
   const clip=current?.videos?.[i];if(!clip)return;const v=$('#case-video');v.pause();v.src=clip.src;v.poster=clip.poster;v.classList.toggle('portrait-video',clip.portrait);$$('[data-video]').forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
 }
@@ -184,4 +201,4 @@ function closeCase(writeHistory=true){
 document.addEventListener('click',e=>{const card=e.target.closest('.project-window,.catalog-card');if(card){if(card.matches('.project-window')&&performance.now()<suppressClickUntil){e.preventDefault();return}openCase(card.dataset.project)}const category=e.target.closest('[data-filter]');if(category)setFilter(category.dataset.filter);const clip=e.target.closest('[data-video]');if(clip)setVideo(Number(clip.dataset.video));const thumb=e.target.closest('[data-image]');if(thumb)setImage(Number(thumb.dataset.image))});
 $('#case-close').addEventListener('click',()=>closeCase());dialog.addEventListener('cancel',e=>{e.preventDefault();closeCase()});$('#image-previous').addEventListener('click',()=>setImage(imageIndex-1));$('#image-next').addEventListener('click',()=>setImage(imageIndex+1));dialog.addEventListener('keydown',e=>{if(e.target.closest('video'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();setImage(imageIndex+(e.key==='ArrowRight'?1:-1))}});$('#case-next').addEventListener('click',()=>openCase($('#case-next').dataset.next));$('#share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);toast('Ссылка на проект скопирована')}catch{toast('Ссылка на проект в адресной строке')}});
 window.addEventListener('popstate',()=>{const p=new URLSearchParams(location.search),next=p.get('filter')||'featured';if(next!==filter)setFilter(next,false);if(p.has('project'))openCase(p.get('project'),false);else closeCase(false)});new ResizeObserver(measure).observe(ribbon);reduced.addEventListener('change',()=>{stopMotion();centre(selected)});icons();
-fetch('data.json?v=case-variants',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).then(data=>{works=data;const p=new URLSearchParams(location.search);setFilter(p.get('filter')||'featured',false);if(p.get('project'))openCase(p.get('project'),false);if(!reduced.matches)gsap.from('.hero-copy',{y:22,opacity:0,duration:.65,ease:'power2.out'})}).catch(()=>{windows.innerHTML='<p class="loading">Не получилось загрузить галерею. <a href="https://t.me/portfolio_Arlachev">Посмотреть работы в Telegram</a></p>'});
+fetch('data.json?v=baza-115',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Data unavailable');return r.json()}).then(data=>{works=data;const p=new URLSearchParams(location.search);setFilter(p.get('filter')||'featured',false);if(p.get('project'))openCase(p.get('project'),false);if(!reduced.matches)gsap.from('.hero-copy',{y:22,opacity:0,duration:.65,ease:'power2.out'})}).catch(()=>{windows.innerHTML='<p class="loading">Не получилось загрузить галерею. <a href="https://t.me/portfolio_Arlachev">Посмотреть работы в Telegram</a></p>'});
