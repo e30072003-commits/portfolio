@@ -22,7 +22,7 @@
 .bs-fees { color:#fff6e8; background:#55263a; padding-block:clamp(62px,7.5vw,118px); }
 .bs-fees .bs-end-title em { color:#f1bf9c; }
 .bs-fee-spread { margin:clamp(32px,4.4vw,70px) 0 clamp(30px,4.5vw,72px); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(20px,4.5vw,88px); }
-.bs-fee { border-top:1px solid #bb8b91; padding-top:18px; }
+.bs-fee { padding-top:4px; }
 .bs-fee-phase { margin:0; color:#efd3c9; font:500 14px/1.4 Onest,sans-serif; }
 .bs-fee h3 { margin:10px 0 26px; min-height:2.4em; max-width:17ch; font:500 clamp(20px,2.1vw,32px)/1.17 Onest,sans-serif; letter-spacing:-.044em; text-wrap:balance; }
 .bs-fee-value { margin:0; font:400 clamp(37px,4.2vw,65px)/1.1 'STIX Two Text',Georgia,serif; font-variant-numeric:lining-nums tabular-nums; letter-spacing:-.057em; white-space:nowrap; }
@@ -40,7 +40,8 @@
 .bs-date-table { width:100%; table-layout:fixed; border-collapse:collapse; text-align:left; color:inherit; }
 .bs-date-table thead th { font:550 15px/1.4 Onest,sans-serif; color:#64585a; vertical-align:bottom; padding:0 24px 12px 0; }
 .bs-date-table th:first-child { width:30%; }
-.bs-date-table tr { border-bottom:1px solid #d5c9bc; }
+.bs-date-table tbody tr:nth-child(odd) { background:#ebe5da; }
+.bs-date-table tbody th:first-child { padding-left:clamp(12px,1.4vw,23px); }
 .bs-date-table tbody th { padding:17px 18px 17px 0; font:400 clamp(26px,3.25vw,48px)/1.12 'STIX Two Text',Georgia,serif; letter-spacing:-.045em; }
 .bs-date-table tbody th small { margin-left:.25em; font:450 13px/1.28 Onest,sans-serif; letter-spacing:0; color:#6b5b59; }
 .bs-date-table td { padding:16px 15px 16px 0; font:450 clamp(16px,1.45vw,22px)/1.36 Onest,sans-serif; }
@@ -60,7 +61,7 @@
 .bs-office .bs-channel { border-radius:100px; border:1px solid #806c6c; padding:10px 18px; margin-top:12px; font-size:15px; }
 .bs-road { margin:0; }
 .bs-road img { display:block; width:100%; height:auto; }
-.bs-office-legal { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; border-top:1px solid #5b4c52; padding-top:23px; color:#d5c9c7; font:400 14px/1.55 Onest,sans-serif; }
+.bs-office-legal { display:grid; grid-template-columns:1fr 1fr 1fr; gap:28px; padding-top:23px; color:#d5c9c7; font:400 14px/1.55 Onest,sans-serif; }
 .bs-office-legal p { margin:0 0 6px; }
 .bs-documents { display:flex; align-items:flex-start; flex-direction:column; gap:7px; }
 .bs-bank summary { color:#f2e6df; padding:0 0 5px; }
@@ -72,9 +73,8 @@
 @media (max-width:760px) {
   .bs-voice-spread { gap:28px; }
   .bs-voice-person { gap:12px; }
-  .bs-fee-spread { grid-template-columns:1fr; gap:0; }
-  .bs-fee { display:grid; grid-template-columns:minmax(0,1fr) max-content; column-gap:16px; align-items:center; padding:18px 0; }
-  .bs-fee:last-child { border-bottom:1px solid #bb8b91; }
+  .bs-fee-spread { grid-template-columns:1fr; gap:30px; }
+  .bs-fee { display:grid; grid-template-columns:minmax(0,1fr) max-content; column-gap:16px; align-items:center; padding:0; }
   .bs-fee-phase { grid-column:1; font-size:13px; }
   .bs-fee h3 { grid-column:1; margin:4px 0 0; min-height:0; }
   .bs-fee-value { grid-column:2; grid-row:1/3; font-size:34px; }
@@ -86,7 +86,7 @@
 @media (max-width:580px) {
   .bs-end-title { font-size:clamp(39px,10.5vw,58px); }
   .bs-voice-spread { grid-template-columns:1fr; gap:36px; }
-  .bs-voice:nth-child(2) { padding:29px 0 0; border-top:1px solid #d5c9bc; }
+  .bs-voice:nth-child(2) { padding:6px 0 0; }
   .bs-voice blockquote { margin:15px 0 11px; font-size:clamp(31px,8vw,39px); }
   .bs-voice-person img { width:72px; }
   .bs-register { gap:10px; align-items:flex-start; }
@@ -95,8 +95,8 @@
   .bs-date-table { display:block; }
   .bs-date-table tbody { display:block; }
   .bs-date-table thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
-  .bs-date-table tr { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; padding:16px 0; }
-  .bs-date-table tbody tr:first-child { border-top:1px solid #d5c9bc; }
+  .bs-date-table tr { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:10px; padding:18px 12px; }
+  .bs-date-table tbody th:first-child {padding-left:0}
   .bs-date-table tbody th { display:block; width:auto; grid-column:1/-1; padding:0; font-size:28px; }
   .bs-date-table td { display:block; padding:0; font-size:15px; }
   .bs-date-table td span { display:block; font-size:12px; color:#6c5a5e; margin-bottom:4px; }
