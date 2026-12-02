@@ -1,87 +1,68 @@
-(() => {
-  const menu = document.getElementById("mobile-menu");
-  const summary = menu.querySelector("summary");
-  menu.querySelector("nav").addEventListener("click", event => {
-    const link = event.target.closest("a");
-    if (link) menu.open = false;
-  });
-  document.addEventListener("click", event => {
-    if (menu.open && !menu.contains(event.target)) menu.open = false;
-  });
-  document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && menu.open) {
-      menu.open = false;
-      summary.focus();
-    }
-  });
+const album = document.querySelector('.album');
+const figures = Array.from(album.querySelectorAll('figure'));
+const picks = album.querySelector('.album-picks');
+const buttons = Array.from(picks.querySelectorAll('button'));
+let current = 0;
 
-  const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
-  const wide = window.matchMedia("(min-width: 901px)");
-  const root = document.documentElement;
-  const hero = document.querySelector(".hero");
-  const panorama = document.querySelector(".horizon-cover");
-  const chapters = document.querySelectorAll(".school-top, .teacher-copy, .practice-notes section, .team-text, .outcomes-copy, .voice, .enroll-heading, .calendar-intro");
-  const photos = document.querySelectorAll(".teacher-photo, .school-photo");
-  let frameId = 0;
-  let observer;
+function showPhoto(index) {
+  current = (index + figures.length) % figures.length;
+  figures.forEach((figure, i) => { figure.hidden = i !== current; });
+  buttons.forEach((button, i) => button.setAttribute('aria-pressed', String(i === current)));
+  picks.querySelector('[aria-live]').textContent = 'Фото ' + (current + 1) + ' из ' + figures.length;
+}
 
-  function updatePhotographs() {
-    frameId = 0;
-    if (!motion.matches) return;
-    const height = window.innerHeight;
-    const chapterBox = panorama.getBoundingClientRect();
-    if (chapterBox.bottom > 0 && chapterBox.top < height) {
-      const entered = Math.min(1, Math.max(0, (height - chapterBox.top) / Math.min(height * .75, chapterBox.height * .95)));
-      panorama.style.setProperty("--land-reveal", (35 + 105 * entered).toFixed(1) + "%");
-    }
-    if (!wide.matches) return;
-    const heroBox = hero.getBoundingClientRect();
-    if (heroBox.bottom > 0) {
-      const progress = Math.min(1, Math.max(0, -heroBox.top / heroBox.height));
-      hero.style.setProperty("--rim-angle", (progress * 16).toFixed(2) + "deg");
-      hero.style.setProperty("--pan-scale", (1 + progress * .043).toFixed(3));
-    }
-    photos.forEach(photo => {
-      const box = photo.getBoundingClientRect();
-      if (box.bottom < 0 || box.top > height) return;
-      const progress = Math.min(1, Math.max(0, (height - box.top) / (height + box.height)));
-      photo.style.setProperty("--lift", ((progress - .5) * 14).toFixed(1) + "px");
-    });
+picks.hidden = false;
+buttons.forEach((button, i) => button.addEventListener('click', () => showPhoto(i)));
+showPhoto(0);
+let touchStart;
+album.addEventListener('touchstart', event => { touchStart = event.changedTouches[0]; }, { passive: true });
+album.addEventListener('touchend', event => {
+  if (!touchStart) return;
+  const end = event.changedTouches[0];
+  const dx = end.clientX - touchStart.clientX;
+  if (Math.abs(dx) > 48 && Math.abs(dx) > 1.4 * Math.abs(end.clientY - touchStart.clientY)) {
+    showPhoto(current + (dx < 0 ? 1 : -1));
   }
+  touchStart = null;
+}, { passive: true });
+album.addEventListener('touchcancel', () => { touchStart = null; });
 
-  function schedule() {
-    if (!frameId && motion.matches) {
-      frameId = requestAnimationFrame(updatePhotographs);
-    }
+const menu = document.querySelector('.small-nav');
+document.addEventListener('click', event => {
+  if (!menu.open) return;
+  if (!menu.contains(event.target) || event.target.closest('nav a')) menu.open = false;
+});
+menu.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
   }
+});
 
-  function syncMotion() {
-    if (observer) observer.disconnect();
-    window.removeEventListener("scroll", schedule);
-    root.classList.toggle("motion-ready", motion.matches);
-    hero.style.removeProperty("--rim-angle");
-    hero.style.removeProperty("--pan-scale");
-    panorama.style.removeProperty("--land-reveal");
-    photos.forEach(photo => photo.style.removeProperty("--lift"));
-    if (!motion.matches) return;
-    if ("IntersectionObserver" in window) {
-      observer = new IntersectionObserver(entries => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("in-view");
-            observer.unobserve(entry.target);
-          }
-        });
-      }, {threshold:.12});
-      chapters.forEach(chapter => {
-        if (!chapter.classList.contains("in-view")) observer.observe(chapter);
-      });
-    }
-    window.addEventListener("scroll", schedule, {passive:true});
-    schedule();
+const panorama = document.querySelector('#panorama');
+const opening = document.querySelector('.cover');
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+let scheduled = false;
+function draw() {
+  scheduled = false;
+  if (reduced.matches) return;
+  const view = window.innerHeight;
+  const image = panorama.getBoundingClientRect();
+  if (image.top < view && image.bottom >= 0) {
+    const progress = Math.min(1, Math.max(0, (view - image.top) / (view * .66 + image.height * .25)));
+    panorama.style.setProperty('--aperture', (1 - progress) * 17 + '%');
+    panorama.style.setProperty('--round', (1 - progress) * 125 + 'px');
+    panorama.style.setProperty('--pan', (progress - .5) * 14 + 'px');
   }
-
-  motion.addEventListener("change", syncMotion);
-  wide.addEventListener("change", syncMotion);
-  syncMotion();
-})();
+  const cover = opening.getBoundingClientRect();
+  if (cover.bottom >= 0) opening.style.setProperty('--drift', Math.min(8, Math.max(0, -cover.top / 38)) + 'px');
+}
+function scheduleDraw() {
+  if (scheduled || reduced.matches) return;
+  scheduled = true;
+  window.requestAnimationFrame(draw);
+}
+window.addEventListener('scroll', scheduleDraw, { passive: true });
+window.addEventListener('resize', scheduleDraw);
+reduced.addEventListener('change', scheduleDraw);
+draw();
