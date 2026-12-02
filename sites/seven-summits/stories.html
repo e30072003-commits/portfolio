@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Концепт медиаархива Клуба 7 Вершин."><meta name="theme-color" content="#006ba6">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Истории из экспедиций — концепт 7 Вершин</title>
+  <link rel="stylesheet" href="styles.css"><script src="data.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+  <div class="concept-bar"><div class="container concept-bar__inner"><span><strong>Инициативный концепт</strong> · неофициальная версия сайта</span><span>Шаблон медиаархива</span></div></div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="site-logo" href="index.html" aria-label="7 Вершин — на главную"><img src="assets/logo.svg" width="128" height="61" alt="Клуб 7 Вершин"></a>
+    <nav class="desktop-nav" aria-label="Основная навигация"><a href="catalog.html">Поездки</a><a href="catalog.html?mode=calendar">Календарь</a><a href="catalog.html?mode=map">Карта</a><a href="stories.html" aria-current="page">Истории</a><a href="guides.html">Гиды</a></nav>
+    <div class="header-actions"><a class="header-phone" href="tel:+74956428866">+7 495 642-88-66<small>Москва · клуб путешественников</small></a><a class="btn btn--dark" href="catalog.html">Найти поездку</a></div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-menu-toggle><span></span></button>
+  </div></header>
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden><nav><a href="catalog.html">Поездки</a><a href="catalog.html?mode=calendar">Календарь</a><a href="catalog.html?mode=map">Карта</a><a href="guides.html">Гиды</a><a href="about.html">О клубе</a></nav></div>
+
+  <main id="main">
+    <section class="stories-hero"><div class="container stories-hero__grid">
+      <div class="stories-hero__copy"><ol class="breadcrumb" aria-label="Хлебные крошки"><li><a href="index.html">Главная</a></li><li>Истории</li></ol><p class="eyebrow">Живой архив клуба</p><h1>Новости, фото, видео и отзывы из экспедиций</h1><p class="lead">Тот же огромный контент, но с понятной связью: маршрут → гид → отчёт → ближайшая поездка.</p><div class="story-filter-bar" role="group" aria-label="Фильтры архива" data-story-filter><button class="is-active" type="button" aria-pressed="true" data-story-type="all">Всё</button><button type="button" aria-pressed="false" data-story-type="news">Новости</button><button type="button" aria-pressed="false" data-story-type="photo">Фото</button><button type="button" aria-pressed="false" data-story-type="video">Видео</button><button type="button" aria-pressed="false" data-story-type="reviews">Отзывы</button></div><p class="story-filter-note" data-story-filter-note aria-live="polite">Показаны все материалы.</p></div>
+      <figure class="stories-hero__media"><img src="assets/elbrus-120905.jpg" width="1024" height="768" alt="Группа альпинистов на снежном склоне"><figcaption>Реальные материалы клуба остаются главным визуалом</figcaption></figure>
+    </div></section>
+
+    <section class="section"><div class="container">
+      <div class="story-search-row"><label><span>Маршрут</span><select><option>Все направления</option><option>Эльбрус</option><option>Килиманджаро</option><option>Эверест</option></select></label><label><span>Гид</span><select><option>Все гиды</option><option>Дмитрий Семенов</option><option>Евгений Федюнин</option></select></label><label><span>Год</span><select><option>2026</option><option>2025</option><option>Весь архив</option></select></label><button class="btn" type="button">Показать</button></div>
+      <div class="media-grid">
+        <article class="media-card media-card--feature" data-story-types="news"><img src="assets/elbrus-120907.jpg" width="1024" height="768" alt="Альпинисты над морем облаков"><div><small>13.07.2026 · отчёт группы</small><h2>Акклиматизация начинается задолго до штурма</h2><p>Отчёт показывает не только вершину, но и реальную работу группы.</p><div class="media-links"><a href="elbrus.html">Программа Эльбруса →</a><a href="guides.html">Гид группы →</a></div></div></article>
+        <article class="media-card" data-story-types="reviews"><img src="assets/elbrus-714.jpg" width="1024" height="768" alt="Двое участников на снежном склоне"><div><small>Отзыв · 28.06.2026</small><h3>«После спуска я забронировал следующую поездку»</h3><a href="https://7vershin.ru/reviews/object_5/#comment_1960" target="_blank" rel="noreferrer">Читать отзыв ↗</a></div></article>
+        <article class="media-card" data-story-types="photo"><img src="assets/elbrus-88102.jpg" width="864" height="1152" alt="Группа на маршруте"><div><small>Фотогалерея</small><h3>Эльбрус: день за днём</h3><a href="elbrus.html#reviews">Открыть архив маршрута →</a></div></article>
+        <article class="media-card media-card--wide" data-story-types="video"><img src="assets/elbrus-719.jpg" width="1024" height="768" alt="Связка альпинистов"><div><small>Видео · киностудия клуба</small><h3>Маршрут глазами участников</h3><p>Видео включено в общий архив и связано с программой.</p></div></article>
+      </div>
+    </div></section>
+
+    <section class="section section--snow"><div class="container"><div class="archive-bridge"><div><p class="eyebrow eyebrow--light">Следующий шаг</p><h2>Понравился маршрут? Выберите ближайший заезд</h2></div><div><strong>02–09 августа</strong><span>Эльбрус с юга · Комфорт</span><a class="btn" href="elbrus.html?date=2026-08-02#dates">Открыть программу</a></div></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="assets/logo.svg" width="142" height="68" alt="Клуб 7 Вершин"><p>Инициативный концепт редизайна.</p></div><div class="footer-col"><h2>Поездки</h2><a href="catalog.html">Все программы</a><a href="catalog.html?mode=calendar">Календарь</a><a href="catalog.html?mode=map">Карта</a></div><div class="footer-col"><h2>Клуб</h2><a href="guides.html">Гиды</a><a href="stories.html">Истории</a><a href="about.html">О клубе</a></div><div class="footer-col"><h2>Контакты</h2><a href="tel:+74956428866">+7 495 642-88-66</a><a href="mailto:info@7vershin.ru">info@7vershin.ru</a><span>Москва</span></div></div><div class="footer-bottom"><span>© <span data-current-year></span> Концепт для портфолио</span><span>Не является официальным сайтом</span></div></div></footer>
+</body>
+</html>

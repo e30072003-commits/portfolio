@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5ee">
+  <meta name="description" content="Презентации Егора Арлачева. Продуктовые серии, материалы для событий и научные доклады со слайдами в полном размере">
+  <link rel="icon" href="ea.svg">
+  <link rel="stylesheet" href="viewer.css">
+  <link rel="preload" as="image" href="plates/krug-1.webp" fetchpriority="high">
+  <title>Презентации | Егор Арлачев</title>
+  <script defer src="works.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="identity" href="../" aria-label="Егор Арлачев, главная"><img src="ea.svg" alt="" width="42" height="42"><span>Егор Арлачев</span></a>
+    <a class="back" href="../">К сайтам</a>
+  </header>
+  <main>
+    <div class="page-title"><h1>Презентации</h1><a href="#archive">Все серии</a></div>
+    <section class="reader" id="reader" aria-label="Просмотр презентации">
+      <div class="sheet">
+        <button type="button" class="view" aria-label="Развернуть слайд" id="opener"><img id="plate" width="1420" height="799" src="plates/krug-1.webp" alt="Возвратный стакан для кампуса, слайд 1"></button>
+        <div class="rail">
+          <span id="counter" aria-live="polite">Слайд 1 из 4</span>
+          <div class="controls"><button type="button" class="step" id="prev" aria-label="Предыдущий слайд">‹</button><button type="button" class="step" id="next" aria-label="Следующий слайд">›</button></div>
+          <button type="button" class="expand" id="expand">Развернуть</button>
+        </div>
+      </div>
+      <div class="notes">
+        <div><p id="role" class="role">Авторский концепт</p><h2 id="work-title" tabindex="-1">Возвратный стакан для кампуса</h2><p id="description" class="description">Как университетское кафе может использовать один стакан несколько раз</p></div>
+        <div id="thumbs" class="thumbs" aria-label="Слайды выбранной работы"></div>
+      </div>
+    </section>
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <div class="archive-top"><h2 id="archive-title">Все серии</h2><div class="filters" aria-label="Темы" id="filters"></div></div>
+      <div class="works" id="works"></div>
+    </section>
+  </main>
+  <footer><span>Егор Арлачев</span><a href="../">К портфолио сайтов</a></footer>
+  <dialog id="lightbox" aria-label="Просмотр слайдов в полном размере">
+    <div class="light-ui"><div class="light-head"><span id="light-title"></span><button type="button" class="light-close" id="close">Закрыть</button></div>
+    <div class="large-frame"><img id="large" alt=""></div>
+    <div class="light-bottom"><button type="button" class="step" id="light-prev" aria-label="Предыдущий слайд">‹</button><span id="light-counter" aria-live="polite"></span><button type="button" class="step" id="light-next" aria-label="Следующий слайд">›</button></div></div>
+  </dialog>
+</body>
+</html>

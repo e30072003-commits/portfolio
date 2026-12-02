@@ -1,0 +1,1 @@
+document.querySelectorAll('.notes-disclosures details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)document.querySelectorAll('.notes-disclosures details').forEach(o=>{if(o!==d)o.open=false})}));

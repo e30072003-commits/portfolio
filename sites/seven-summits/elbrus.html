@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Концепт страницы программы: восхождение на Эльбрус с юга, 8 дней, программа Комфорт.">
+  <meta name="theme-color" content="#111719">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Эльбрус с юга — концепт 7 Вершин</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <div class="concept-bar">
+    <div class="container concept-bar__inner">
+      <span><strong>Инициативный концепт</strong> · неофициальная версия сайта</span>
+      <span>Цена и даты зафиксированы 14.07.2026</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="7 Вершин — на главную">
+        <img src="assets/logo.svg" width="128" height="61" alt="Клуб 7 Вершин">
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="catalog.html" aria-current="page">Поездки</a>
+        <a href="catalog.html?mode=calendar">Календарь</a>
+        <a href="catalog.html?mode=map">Карта</a>
+        <a href="stories.html">Истории</a>
+        <a href="guides.html">Гиды</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74956428866">
+          +7 495 642-88-66
+          <small>Москва · клуб путешественников</small>
+        </a>
+        <button class="btn btn--dark" type="button" data-open-booking>Оставить заявку</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-menu-toggle><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Мобильная навигация">
+      <a href="catalog.html">Поездки</a>
+      <a href="catalog.html?mode=calendar">Календарь</a>
+      <a href="catalog.html?mode=map">Карта</a>
+      <a href="stories.html">Истории</a>
+      <a href="guides.html">Гиды</a>
+    </nav>
+    <div class="mobile-menu__meta">
+      <a href="tel:+74956428866">+7 495 642-88-66</a>
+      <span>Москва · ежедневно</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="detail-hero" aria-labelledby="trip-title">
+      <div class="container detail-hero__grid">
+        <figure class="detail-hero__media">
+          <img src="assets/elbrus-719.jpg" width="1024" height="768" alt="Связка альпинистов поднимается по снежному склону Эльбруса">
+          <figcaption class="image-caption">Эльбрус · классический южный маршрут · фотография из публичной галереи программы</figcaption>
+        </figure>
+        <div class="detail-hero__content">
+          <ol class="breadcrumb" aria-label="Хлебные крошки">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Россия</a></li>
+            <li><a href="catalog.html">Кавказ</a></li>
+            <li aria-current="page">Эльбрус</li>
+          </ol>
+          <p class="eyebrow">Первая большая вершина</p>
+          <h1 class="detail-title" id="trip-title">Эльбрус с юга: классический маршрут</h1>
+          <p class="detail-lead">Западная вершина · 5 642 м · 8 дней · программа уровня «Комфорт»</p>
+          <p>Технически маршрут несложный, но высота, погода и длинный день восхождения требуют подготовки и дисциплины.</p>
+
+          <div class="detail-facts" aria-label="Основные параметры программы">
+            <div class="detail-fact"><strong>8 дней</strong><small>длительность</small></div>
+            <div class="detail-fact"><strong>6–12 человек</strong><small>размер группы</small></div>
+            <div class="detail-fact"><strong>Апрель–сентябрь</strong><small>сезон на странице программы</small></div>
+            <div class="detail-fact"><strong>от 168 740 ₽</strong><small>сводная цена сайта</small></div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn" type="button" data-scroll-to="#dates">Выбрать дату <span aria-hidden="true">↓</span></button>
+            <button class="btn btn--ghost" type="button" data-scroll-to="#fit">Проверить готовность</button>
+          </div>
+          <p class="price-snapshot">Ближайшие даты стоят дороже сводной цены «от». Ниже показываем стоимость отдельно для каждого заезда.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="local-nav" aria-label="Разделы программы" data-local-nav>
+      <div class="container local-nav__inner">
+        <a class="is-current" href="#overview" aria-current="location">Обзор</a>
+        <a href="#dates">Даты и цена</a>
+        <a href="#route">Маршрут</a>
+        <a href="#preparation">Подготовка</a>
+        <a href="#safety">Безопасность</a>
+        <a href="#team">Команда</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </nav>
+
+    <div class="container detail-body">
+      <div class="detail-content">
+        <section class="detail-section" id="overview" aria-labelledby="overview-title">
+          <p class="eyebrow">Коротко о программе</p>
+          <h2 id="overview-title">Восхождение начинается не в день штурма</h2>
+          <p class="lead">До вершины — акклиматизация, снежные занятия, выход к скалам Пастухова, отдых и резерв на погоду.</p>
+          <p>Поэтому программа занимает восемь дней. Такой ритм не гарантирует вершину, но даёт группе время адаптироваться и подготовиться к длинному штурмовому дню.</p>
+
+          <div class="photo-pair">
+            <img src="assets/elbrus-120907.jpg" width="1024" height="768" alt="Группа над морем облаков на Эльбрусе" loading="lazy">
+            <img src="assets/elbrus-120904.jpg" width="1024" height="1365" alt="Участник отдыхает в условиях плохой видимости на склоне" loading="lazy">
+          </div>
+        </section>
+
+        <section class="detail-section" id="dates" aria-labelledby="dates-title">
+          <p class="eyebrow">Даты и цены</p>
+          <h2 id="dates-title">Цена принадлежит конкретному заезду</h2>
+          <p>Выберите дату — стоимость, гид и публичный счётчик обновятся в карточке заявки. Данные зафиксированы 14 июля 2026 года.</p>
+
+          <fieldset style="border:0;padding:0;margin:0">
+            <legend class="sr-only">Выберите дату поездки</legend>
+            <div class="date-list" data-date-options></div>
+          </fieldset>
+          <p class="count-note" data-count-note tabindex="-1" hidden>На действующем сайте не пояснено, обозначает счётчик записавшихся участников или свободные места. Поэтому концепт показывает исходное значение без рискованной трактовки.</p>
+        </section>
+
+        <section class="detail-section" id="fit" aria-labelledby="fit-title">
+          <p class="eyebrow">Честная квалификация</p>
+          <h2 id="fit-title">Кому подходит — и когда лучше не спешить</h2>
+          <div class="fit-grid">
+            <article class="fit-card">
+              <h3>Подходит, если</h3>
+              <ul class="check-list">
+                <li>хочется пройти первую большую высотную вершину;</li>
+                <li>есть готовность тренироваться до поездки;</li>
+                <li>вы принимаете решения гида и возможность разворота;</li>
+                <li>устраивают несколько ночей в горном приюте.</li>
+              </ul>
+            </article>
+            <article class="fit-card fit-card--caution">
+              <h3>Пока не подходит, если</h3>
+              <ul class="check-list">
+                <li>нет возможности подготовиться физически;</li>
+                <li>нужна гарантированная вершина при любой погоде;</li>
+                <li>не готовы к холоду и выходу в 01:00–02:00;</li>
+                <li>медицинские вопросы ещё не обсуждались с врачом.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="detail-section" id="route" aria-labelledby="route-title">
+          <p class="eyebrow">Программа по дням</p>
+          <h2 id="route-title">Красная нить показывает реальный прогресс</h2>
+          <p>Расписание может меняться по решению гида из-за погоды, состояния группы и условий на маршруте.</p>
+
+          <div class="route-timeline">
+            <article class="route-day">
+              <span class="route-day__number">День 01</span>
+              <div><h3>Встреча в Минеральных Водах</h3><p>Прилёт до 13:00, сбор группы, трансфер не позднее 14:00 и размещение в отеле.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 02</span>
+              <div><h3>Первая акклиматизация</h3><p>Выход на 2700–2750 м, затем прокат и индивидуальный подбор снаряжения.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 03</span>
+              <div><h3>Гара-Баши и снежные занятия</h3><p>Канатная дорога до 3700 м, выход к Приюту-11, работа в кошках и первая ночь в приюте.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 04</span>
+              <div><h3>Скалы Пастухова</h3><p>Акклиматизационный выход на 4600–4800 м и возвращение в приют.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 05</span>
+              <div><h3>Отдых и подготовка</h3><p>Проверка снаряжения, брифинг; возможен спуск до 2700 м.</p></div>
+            </article>
+            <article class="route-day route-day--summit">
+              <span class="route-day__number">День 06 · ключевой</span>
+              <div><h3>Штурм Западной вершины, 5 642 м</h3><p>Выход в 01:00–02:00 либо ратрак до 4600 м. Подъём и спуск занимают 8–12 часов. Решение продолжать принимает гид.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 07</span>
+              <div><h3>Резерв погоды</h3><p>Дополнительная возможность для восхождения либо спуск в Азау и свободное время.</p></div>
+            </article>
+            <article class="route-day">
+              <span class="route-day__number">День 08</span>
+              <div><h3>Возвращение</h3><p>Завтрак, выезд до 12:00 и трансфер в Минеральные Воды продолжительностью 3–3,5 часа.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="detail-section" id="included" aria-labelledby="included-title">
+          <p class="eyebrow">Стоимость без сюрпризов</p>
+          <h2 id="included-title">Что включено</h2>
+          <div class="included-grid">
+            <article class="included-card">
+              <h3>В стоимости</h3>
+              <ul class="check-list">
+                <li>трансферы по программе;</li>
+                <li>4 ночи в гостинице и 3–4 ночи в приюте;</li>
+                <li>трёхразовое питание с обеда первого дня;</li>
+                <li>канатные дороги и общественное снаряжение;</li>
+                <li>основной и дополнительные гиды на штурме;</li>
+                <li>пробная гипоксическая тренировка.</li>
+              </ul>
+            </article>
+            <article class="included-card included-card--not">
+              <h3>Оплачивается отдельно</h3>
+              <ul class="check-list">
+                <li>перелёт до Минеральных Вод;</li>
+                <li>личное снаряжение и прокат;</li>
+                <li>одноместное размещение;</li>
+                <li>ратрак в ночь восхождения;</li>
+                <li>пермит и альпинистская страховка;</li>
+                <li>чаевые и изменения программы.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="detail-section" id="preparation" aria-labelledby="prep-title">
+          <p class="eyebrow">Подготовка</p>
+          <h2 id="prep-title">Что сделать до поездки</h2>
+          <p>Это не медицинская диагностика и не обещание успеха. План нужно согласовать с гидом, а медицинские вопросы — с врачом.</p>
+          <div class="prep-grid">
+            <article class="prep-card"><span>01</span><h3>Выносливость</h3><p>Регулярные аэробные тренировки и длинная ходьба с набором высоты.</p></article>
+            <article class="prep-card"><span>02</span><h3>Снаряжение</h3><p>Ботинки, кошки и одежду подбирают заранее, а не утром перед выходом.</p></article>
+            <article class="prep-card"><span>03</span><h3>Страховка</h3><p>Поиск, спасработы, медицинская транспортировка и вертолётная эвакуация.</p></article>
+          </div>
+        </section>
+
+        <section class="detail-section" id="safety" aria-labelledby="safety-title">
+          <p class="eyebrow">Безопасность</p>
+          <h2 id="safety-title">Решения принимаются по условиям, а не по обещанию продажи</h2>
+          <div class="safety-process">
+            <div class="safety-process__copy">
+              <h3>План B — часть программы</h3>
+              <p>Гид может изменить темп, маршрут или остановить штурм. Резервный день предусмотрен заранее, но вторая попытка может потребовать отдельного индивидуального гида.</p>
+            </div>
+            <div class="safety-process__facts">
+              <span><strong>1 гид на 2–3 участников</strong><small>во время штурма по описанию программы</small></span>
+              <span><strong>Рация, GPS и телефон</strong><small>средства связи у гида</small></span>
+              <span><strong>8–12 часов</strong><small>продолжительность подъёма и спуска</small></span>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-section" id="team" aria-labelledby="team-title">
+          <p class="eyebrow">Команда</p>
+          <h2 id="team-title">Вы знаете, кто ведёт выбранную дату</h2>
+          <div class="program-guide">
+            <div class="program-guide__portrait"><img src="assets/guide-semenov.jpg" width="1024" height="1536" alt="Гид Дмитрий Семенов" data-selected-guide-photo></div>
+            <div class="program-guide__copy">
+              <h3 data-selected-guide>Дмитрий Семенов</h3>
+              <p>Имя гида меняется вместе с выбранной датой. На рабочем сайте здесь отображаются квалификация, языки, опыт и связанные отзывы.</p>
+              <a class="text-link" href="https://7vershin.ru/guides/88/" target="_blank" rel="noreferrer" data-selected-guide-link>Профиль гида <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </section>
+
+        <section class="detail-section" id="reviews" aria-labelledby="reviews-title">
+          <p class="eyebrow">Отзывы и живой архив</p>
+          <h2 id="reviews-title">Опыт людей связан с маршрутом и гидом</h2>
+          <article class="review-card">
+            <blockquote>«После спуска я забронировал следующую поездку»</blockquote>
+            <cite>Иван Сигида · о программе Эльбруса и гиде Евгении Федюнине · 28.06.2026</cite>
+          </article>
+          <div class="archive-cards">
+            <a class="archive-card" href="https://7vershin.ru/news/all/item_20241/" target="_blank" rel="noreferrer"><small>13.07.2026 · отчёт</small><h3>«Аккордина» на Чегете</h3><p>Первый акклиматизационный выход с Дмитрием Семеновым.</p></a>
+            <a class="archive-card" href="https://7vershin.ru/news/all/item_20236/" target="_blank" rel="noreferrer"><small>13.07.2026 · вершина</small><h3>Группа «2-й тайм»</h3><p>Новость о восхождении с Евгением Федюниным.</p></a>
+          </div>
+        </section>
+
+        <section class="detail-section" id="faq" aria-labelledby="faq-title">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Перед заявкой</h2>
+          <div class="faq-list">
+            <details>
+              <summary>Вершина гарантирована?</summary>
+              <p>Нет. Решение о выходе и продолжении восхождения принимает гид с учётом погоды, состояния маршрута и участников.</p>
+            </details>
+            <details>
+              <summary>Можно ли ехать без альпинистского опыта?</summary>
+              <p>Маршрут называют технически несложным, но он требует хорошей физической формы, подготовки и готовности выполнять решения гида.</p>
+            </details>
+            <details>
+              <summary>Зачем отдельная цена у каждой даты?</summary>
+              <p>На действующем сайте сводная цена «от» и цены ближайших заездов различаются. Поэтому в концепте стоимость всегда привязана к выбранной дате.</p>
+            </details>
+            <details>
+              <summary>Что означает «11 человек» у даты?</summary>
+              <p>Публичная страница не поясняет семантику счётчика. Перед production-внедрением её нужно подтвердить у компании.</p>
+            </details>
+            <details>
+              <summary>Когда оплачивается поездка?</summary>
+              <p>На странице указана предоплата 30 000 ₽ и полная оплата не позднее чем за 60 дней до начала. Условия обязательно перепроверяются перед договором.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="detail-section" aria-labelledby="final-title">
+          <div class="consultation">
+            <div>
+              <h2 id="final-title">Готовы обсудить Эльбрус?</h2>
+              <p>Выберите дату и оставьте контакты. В прототипе заявка демонстрационная и никуда не отправляется.</p>
+            </div>
+            <button class="btn btn--light" type="button" data-open-booking>Оставить заявку</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="booking-aside" aria-label="Выбранная дата">
+        <div class="booking-card">
+          <p class="booking-card__label">Выбранная программа</p>
+          <p class="booking-card__price" data-selected-price>204 260 ₽</p>
+          <p class="booking-card__date" data-selected-date>2–9 августа 2026</p>
+          <div class="booking-card__facts">
+            <span><small>Гид</small><strong data-selected-guide>Дмитрий Семенов</strong></span>
+            <span><small>Публичный счётчик</small><strong data-selected-count>По данным сайта: 11 человек</strong></span>
+            <span><small>Предоплата</small><strong>30 000 ₽</strong></span>
+          </div>
+          <button class="btn btn--wide" type="button" data-open-booking>Оставить заявку</button>
+          <p class="booking-card__note">Демонстрационная форма. Данные не передаются компании.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" width="142" height="68" alt="Клуб 7 Вершин">
+          <p>Инициативный концепт редизайна. Реальные материалы используются исключительно для демонстрации идеи.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Поездки</h2>
+          <a href="catalog.html">Все программы</a>
+          <a href="catalog.html?mode=calendar">Календарь</a>
+          <a href="catalog.html?mode=projects">Проекты клуба</a>
+        </div>
+        <div class="footer-col">
+          <h2>Эльбрус</h2>
+          <a href="#dates">Даты и цены</a>
+          <a href="#route">Маршрут</a>
+          <a href="#safety">Безопасность</a>
+        </div>
+        <div class="footer-col">
+          <h2>Контакты</h2>
+          <a href="tel:+74956428866">+7 495 642-88-66</a>
+          <a href="mailto:info@7vershin.ru">info@7vershin.ru</a>
+          <span>Москва</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year></span> Концепт для портфолио</span>
+        <span>Не является официальным сайтом или публичной офертой</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-booking-bar" aria-label="Быстрая заявка">
+    <span><small data-selected-date>2–9 августа 2026</small><strong data-selected-price>204 260 ₽</strong></span>
+    <button class="btn" type="button" data-open-booking>Оставить заявку</button>
+  </div>
+
+  <dialog class="booking-dialog" data-booking-dialog aria-labelledby="dialog-title">
+    <div data-booking-form-view>
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow" style="margin-bottom:8px">Эльбрус с юга</p>
+          <h2 id="dialog-title">Заявка без обязательств</h2>
+        </div>
+        <button class="dialog-close" type="button" aria-label="Закрыть форму" data-close-booking>×</button>
+      </div>
+      <div class="dialog-body">
+        <p class="dialog-intro">Менеджер уточнит опыт, подготовку и доступность даты. Эта форма работает только внутри прототипа.</p>
+        <form novalidate>
+          <p class="form-summary" role="alert" data-form-summary hidden></p>
+          <div class="form-grid">
+            <div class="field">
+              <label for="booking-name">Имя *</label>
+              <input id="booking-name" name="name" autocomplete="name" required aria-describedby="error-name">
+              <span class="field-error" id="error-name" data-error data-error-for="name"></span>
+            </div>
+            <div class="field">
+              <label for="booking-phone">Телефон или мессенджер *</label>
+              <input id="booking-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required aria-describedby="error-phone">
+              <span class="field-error" id="error-phone" data-error data-error-for="phone"></span>
+            </div>
+            <div class="field field--wide">
+              <label for="booking-date">Выбранная дата</label>
+              <input id="booking-date" name="date" value="2–9 августа 2026" data-booking-date-field readonly>
+            </div>
+            <div class="field field--wide">
+              <label for="booking-comment">Что важно учесть?</label>
+              <textarea id="booking-comment" name="comment" placeholder="Опыт в горах, вопросы по подготовке или размещению"></textarea>
+            </div>
+          </div>
+          <label class="consent">
+            <input name="consent" type="checkbox" required aria-describedby="error-consent">
+            <span>Согласен на обработку данных для ответа на заявку. В прототипе данные фактически не отправляются.</span>
+          </label>
+          <span class="field-error" id="error-consent" data-error data-error-for="consent"></span>
+          <div class="form-actions">
+            <button class="btn" type="submit">Отправить заявку</button>
+            <small>Без оплаты на этом шаге</small>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="dialog-body success-view" data-booking-success hidden>
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <h2>Заявка готова</h2>
+      <p><span data-success-name></span>, в реальном сайте менеджер получил бы запрос на дату <strong data-success-date></strong>. В концепте ничего не отправлено.</p>
+      <button class="btn" type="button" data-success-close>Вернуться к программе</button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "created_on": "2026-10-17",
+  "graphics": [
+    {
+      "path": "port-map.svg",
+      "creator": "Original graphic created for PB001 Port concept",
+      "source": "local build.cjs",
+      "third_party_artwork": false
+    }
+  ],
+  "fonts": {
+    "family": "IBM Plex",
+    "copyright": "Copyright 2017 IBM Corp. with Reserved Font Name Plex",
+    "license": "SIL Open Font License1.1",
+    "license_file": "LICENSE.txt",
+    "original_manifest": "SOURCES.json",
+    "local_copy_from": "websites/practices/PW004/assets",
+    "repository": "https://github.com/IBM/plex"
+  },
+  "dropbox_assets_copied": false
+}

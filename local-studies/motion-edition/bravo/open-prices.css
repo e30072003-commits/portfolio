@@ -1,0 +1,47 @@
+.founder-story{padding:90px max(6vw,22px) 105px;background:#f8f0f7;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(42px,8vw,145px);align-items:center;color:#422748}
+.founder-photo{width:min(100%,435px);justify-self:center;margin:0;position:relative;transform:rotate(-2deg);background:#fff9fc;padding:13px 13px 0;box-shadow:0 10px 35px #57304816}
+.founder-photo img{width:100%;height:auto;display:block}
+.founder-photo figcaption{font:500 15px/1.35 Rubik,sans-serif;padding:16px 5px 18px;text-align:center}
+.founder-copy{max-width:635px}.founder-note{font:500 15px/1.3 Rubik,sans-serif;margin:0 0 20px}
+.founder-copy h2{font:600 clamp(37px,4.2vw,68px)/1.07 Rubik,sans-serif;letter-spacing:-.055em;margin:0 0 25px;color:inherit}
+.founder-copy>p:not(.founder-note){font:400 clamp(16px,1.35vw,20px)/1.55 Rubik,sans-serif;max-width:40ch;margin:16px 0;color:#57435a}
+.care-options{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0 25px;max-width:530px}
+.care-options a{background:#ead9e8;border-radius:6px;padding:12px 16px;min-height:44px;font:500 14px/1.3 Rubik,sans-serif;color:#503452}.care-options a:nth-child(2){background:#f3e1bb}.care-options a:nth-child(3){background:#e8d7f2}.care-options a:nth-child(4){background:#eadfe8}.care-options a:hover{filter:brightness(.97)}
+.founder-copy>p.booking-note{font-size:15px;margin-bottom:20px}
+.founder-book{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:14px 23px;border-radius:100px;background:#47244e;color:#fff8f1!important;font:500 15px/1.2 Rubik,sans-serif;text-align:center}
+.founder-book:hover{background:#613768}
+.pet-album{padding-block:85px;background:#fff0c9}.pet-album:before{display:none}
+.album-copy h2{font-size:clamp(47px,6vw,88px)}
+.open-menu{padding:85px max(6vw,22px) 75px;background:#f7f0f7;color:#422748}
+.open-menu-head{display:grid;grid-template-columns:1fr .75fr;align-items:end;gap:60px;margin-bottom:42px}
+.price-note{font:500 15px/1.3 Rubik,sans-serif;margin:0 0 14px}.open-menu h2{font:600 clamp(43px,5vw,76px)/1 Rubik,sans-serif;letter-spacing:-.055em;margin:0;color:inherit}
+.price-context{padding-bottom:4px;font-size:16px;max-width:36ch}.price-context p{margin:0 0 12px}.price-context p:nth-child(2){font-size:14px;color:#715876}
+.whole-price{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;border-radius:100px;background:#e3d1e6;color:#432748;font:500 14px/1.2 Rubik,sans-serif;text-align:center}.whole-price:hover{background:#d8bedc}
+.care-prices{border-collapse:collapse;width:100%;font:400 16px/1.4 Rubik,sans-serif;color:#48324e;table-layout:fixed}
+.care-prices th,.care-prices td{padding:19px 20px;vertical-align:middle;border-bottom:1px solid #d9c8dc;text-align:left}
+.care-prices thead th{font-size:13px;font-weight:500;color:#67516c;background:#eadfeb;padding:16px 20px;line-height:1.3}
+.care-prices th:first-child{width:29%}.care-prices tbody th{font-weight:500;font-size:17px}
+.care-prices tbody tr:nth-child(even){background:#fdf9fc66}.care-prices td strong{font-weight:500}.rate-line{display:block;white-space:normal;line-height:1.7}.rate-line+.rate-line{margin-top:1px}.not-listed{font-size:14px;color:#816d84}
+.rate-condition{display:inline-block;min-width:67px;font-size:13px;color:#78617c;margin-right:7px}
+.open-menu-end{margin-top:28px;display:flex;justify-content:space-between;gap:32px;align-items:center}.open-menu-end p{font-size:14px;line-height:1.5;max-width:54ch;color:#6d5573}.open-menu-end>div{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;flex-shrink:0}.open-menu-end .whole-price{background:transparent;border:1px solid #bba1c0}
+.full-price-page{background:#f7f0f7;color:#422748}
+.price-page-head{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px max(6vw,22px);max-width:1440px;margin:auto}
+.price-page-head img{width:91px;height:78px;object-fit:contain}.price-page-head>a{font-size:15px;padding:7px 0}.price-page-head>a:last-child{font-weight:500}
+.price-page-intro{padding:50px max(6vw,22px) 40px;max-width:1440px;margin:auto}.price-page-intro>p{font-size:15px;line-height:1.5;margin:0 0 15px}.price-page-intro h1{font:600 clamp(42px,5.5vw,82px)/1.03 Rubik,sans-serif;letter-spacing:-.05em;margin:0 0 25px;color:inherit}
+.price-index{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.price-index a{background:#eadbea;padding:12px 16px;border-radius:100px;font-size:14px;font-weight:500;min-height:44px}.price-index a:hover{background:#d8c1db}
+.complete-tables{padding:0 max(6vw,22px);max-width:1440px;margin:auto}.price-group{padding-top:40px;margin-bottom:45px;scroll-margin-top:25px}.price-group h2{font:550 clamp(28px,3vw,45px)/1.13 Rubik,sans-serif;letter-spacing:-.04em;margin:0 0 24px;color:inherit}
+.price-page-end{max-width:1440px;margin:auto;padding:15px max(6vw,22px) 70px;display:flex;align-items:center;flex-wrap:wrap;gap:18px}.price-page-end>p{font-size:15px}.price-page-end>a:last-child{font-size:15px;background:#eadbea;padding:13px 18px;border-radius:100px}.full-price-page .case-footer{margin-top:0}
+@media(max-width:800px){
+ .founder-story{padding:47px 22px 55px;gap:35px;grid-template-columns:1fr}.founder-photo{width:min(78%,350px);order:2;padding:10px 10px 0;transform:rotate(-1.5deg)}.founder-photo figcaption{font-size:13px;padding:13px 2px}.founder-copy{max-width:none}.founder-note{font-size:13px;margin-bottom:15px}.founder-copy h2{font-size:clamp(34px,8.7vw,51px);margin-bottom:20px}.founder-copy>p:not(.founder-note){font-size:16px;line-height:1.5;margin:12px 0}.care-options{gap:7px;margin:20px 0}.care-options a{font-size:13px;padding:10px 13px}.founder-copy>p.booking-note{font-size:14px;margin-bottom:18px}.founder-book{font-size:14px;min-height:46px;padding:13px 20px}
+ .pet-album{padding-block:46px}.album-copy h2{font-size:44px}.album-copy h2 em:before{content:' '}
+ .open-menu{padding:44px 22px 46px}.open-menu-head{display:block;margin-bottom:23px}.open-menu h2{font-size:44px;line-height:1.02}.open-menu h2 br{display:none}.price-note{font-size:13px;margin-bottom:10px}.price-context{max-width:none;margin-top:18px;font-size:15px}.price-context p{margin:8px 0}.price-context .whole-price{margin-top:8px}
+ .care-prices,.care-prices tbody,.care-prices tr,.care-prices th,.care-prices td{display:block;width:100%}
+ .care-prices thead{display:none}.care-prices tr{padding:16px 0 18px;border-top:1px solid #d9c8dc}.care-prices th:first-child{width:100%}.care-prices tbody th{font-size:19px;font-weight:550;line-height:1.2;border:0;padding:5px 0 12px;color:#462748}
+ .care-prices td{border:0;padding:5px 0;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:2px 16px;font-size:15px;line-height:1.3}
+ .care-prices td:before{content:attr(data-label);font-size:13px;line-height:1.5;color:#725c76;grid-column:1;grid-row:1 / span 5;max-width:24ch;align-self:start}
+ .care-prices td .rate-line,.care-prices td .not-listed{grid-column:2;line-height:1.5;text-align:right}.care-prices td .rate-line:first-of-type{grid-row:1}.rate-line+.rate-line{margin-top:2px}.care-prices tbody tr:nth-child(even){background:transparent}
+ .care-prices .rate-condition{font-size:12px;min-width:0;margin-right:6px}.care-prices .rate-line strong{white-space:nowrap}
+ .open-menu-end{display:block;margin-top:18px}.open-menu-end p{font-size:14px}.open-menu-end>div{justify-content:flex-start;margin-top:20px}.open-menu-end .whole-price{font-size:13px}
+ .price-page-head{gap:10px;padding:16px 20px}.price-page-head img{width:69px;height:61px}.price-page-head>a{font-size:13px}.price-page-head>a:nth-child(2){display:none}.price-page-intro{padding:28px 20px 10px}.price-page-intro>p{font-size:14px}.price-page-intro h1{font-size:43px;margin-bottom:18px}.price-index{gap:6px;margin-top:22px}.price-index a{font-size:12px;padding:9px 12px;min-height:40px}.complete-tables{padding:0 20px}.price-group{margin-bottom:25px;padding-top:35px}.price-group h2{font-size:29px;margin-bottom:17px;overflow-wrap:anywhere}.price-page-end{padding:15px 20px 40px;gap:15px}.price-page-end>p{font-size:14px}.price-page-end>a:last-child{font-size:14px}
+}
+@media(max-width:350px){.founder-story,.open-menu{padding-inline:17px}.founder-copy h2{font-size:31px}.open-menu h2{font-size:37px}.care-options a{font-size:12px}.care-prices td{gap:2px 9px;font-size:14px}.care-prices td:before{font-size:12px}.price-page-intro h1{font-size:36px}.price-page-head{padding-inline:17px}.price-page-head>a:last-child{font-size:12px}}

@@ -1,0 +1,15 @@
+Audio used by Ryvok
+
+Meditation: "Placid Ambient" by MusicLFiles, CC BY 4.0.
+Source: https://commons.wikimedia.org/wiki/File:Placid_Ambient_by_MusicLFiles.ogg
+License: https://creativecommons.org/licenses/by/4.0/
+
+Rain and thunder: recorded by Caesar, dedicated to the public domain.
+Source: https://commons.wikimedia.org/wiki/File:Rain_and_thunder.ogg
+
+Campfire: "Dry grass burning in open fireplace" by ezwa, public domain.
+Source: https://commons.wikimedia.org/wiki/File:Dry_grass_burning_in_open_fireplace.ogg
+
+Ocean: "Oceanwavescrushing" by Luftrum, CC BY 3.0.
+Source: https://commons.wikimedia.org/wiki/File:Oceanwavescrushing.ogg
+License: https://creativecommons.org/licenses/by/3.0/

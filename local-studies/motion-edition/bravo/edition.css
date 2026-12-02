@@ -1,0 +1,23 @@
+:root{--paper:#fffcf9;--lilac:#e9e1f8;--ink:#342042;--berry:#492554;--muted:#605467;--focus:#64237b}
+body{background:var(--paper);color:var(--ink)}
+.site-head.wrap{width:100%;padding:20px 4.5vw;background:var(--lilac);min-height:104px;gap:30px}
+.site-head .brand img{width:86px;height:74px}.head-contact a{font-weight:600}.desktop-nav{gap:26px}.site-head a:hover{text-decoration:underline}
+.sticker-cover{background:var(--lilac);overflow:hidden}.sticker-intro{padding:clamp(25px,3vw,48px) 6vw 10px;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.sticker-intro h1{font:650 clamp(68px,7.9vw,127px)/.9 Rubik,sans-serif;letter-spacing:-.07em;color:#382443;margin:0}.sticker-copy{padding-top:10px;max-width:330px;font-size:clamp(16px,1.5vw,22px)}
+.sticker-copy p{line-height:1.3}.sticker-cta{display:table;padding:15px 25px;background:#44244e;border-radius:100px;color:#fff;text-decoration:none;font-size:17px;margin-top:18px;font-weight:500}.sticker-cta:hover{background:#622d71}
+.sticker-price{font-size:14px;display:inline-block;padding:9px 1px;text-underline-offset:4px}
+.pack{position:relative;margin-top:8px;line-height:0}.pack img{width:100%;display:block;height:clamp(350px,46vh,620px);object-fit:cover;object-position:50% 45%;animation:unpack .7s ease-out both}
+@keyframes unpack{from{transform:translateY(15px);opacity:.9}to{transform:none;opacity:1}}
+.price-section{background:#fffaf3;padding-block:72px}.price-layout{align-items:start;gap:8vw}.price-section .price-intro h2,.care h2,.visit h2{max-width:620px;font:600 clamp(34px,5vw,78px)/.98 Rubik,sans-serif;letter-spacing:-.065em}.prices{padding:clamp(20px,3vw,48px);background:#f0e8f2;border-radius:38px 38px 10px 38px}.care .section-intro p{font-size:15px}.work-strip{gap:28px}.work-strip figure{background:#eee5f1;border:7px solid white;box-shadow:0 7px 19px #412a3d19;align-self:start;transform:rotate(-2deg)}.work-strip figure:nth-child(2){transform:rotate(2deg)}.work-strip figure:nth-child(3){transform:rotate(-1deg)}.work-strip img{object-fit:contain;aspect-ratio:1.4;border-radius:0;background:#fff}.work-strip figcaption{background:white;padding:12px 8px}
+.visit{border-top:1px solid #ded2df}.button,.secondary{border-radius:30px}.case-footer{color:#514656}
+@media(max-width:800px){.site-head.wrap{min-height:auto;padding:12px 18px;gap:12px}.site-head .brand img{width:66px;height:57px}.site-head .desktop-nav{display:none}.site-head .head-contact{margin-left:auto;text-align:right}.site-head .mobile-nav{display:block}.sticker-intro{padding:26px 22px 10px;display:block}.sticker-intro h1{font-size:clamp(58px,12vw,86px);line-height:.94}.sticker-intro h1 br{display:none}.sticker-intro h1 br:after{content:' '}.sticker-copy{margin-top:13px;max-width:none;padding:0}.sticker-copy p{font-size:16px}.sticker-cta{display:inline-flex;font-size:15px;margin-top:14px;padding:14px 17px}.sticker-price{margin-left:10px;font-size:13px}.pack{margin-top:20px}.pack img{height:clamp(220px,34svh,370px);object-fit:cover;object-position:50% 70%}.price-section{padding-block:48px}.price-layout{gap:26px}.price-intro>p{margin:14px 0 20px}.work-strip{padding-inline:7px;gap:25px}.work-strip img{max-height:none}.visit{gap:22px}}
+@media(max-width:400px){.sticker-intro h1 br{display:block}.sticker-intro h1{font-size:54px}.sticker-price{margin-left:5px}.prices{border-radius:24px 24px 8px 24px}.site-head .head-contact{font-size:12px}.site-head .head-contact a{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.pack img{animation:none}}
+@media(min-width:801px){.pack img{height:auto;object-fit:contain}}
+@media(max-width:800px){.work-strip{margin-inline:6px}.work-strip figure{transform:rotate(-1deg)}.work-strip figure:nth-child(2){transform:rotate(1deg)}.sticker-intro h1 br{display:block}.pack img{object-position:50% 0}}
+
+/* Each salon photograph is a complete before-and-after diptych. Keep both panels readable */
+.work-strip figure{display:block;min-width:0}
+.work-strip img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+.work-strip figcaption{padding:12px 10px 10px;line-height:1.25}
+@media(max-width:800px){.work-strip{display:grid;grid-template-columns:1fr;gap:30px;padding:5px 2px 10px;margin-inline:8px}.work-strip figure{display:block;background:#fff}.work-strip figcaption{padding:10px 8px 8px;font-size:18px}}

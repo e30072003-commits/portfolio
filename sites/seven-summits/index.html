@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Инициативный концепт редизайна сайта Горного клуба 7 Вершин.">
+  <meta name="theme-color" content="#111719">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Восхождения и горные путешествия — концепт 7 Вершин</title>
+  <link rel="stylesheet" href="styles.css?v=20260718-2">
+  <script src="data.js?v=20260718-2" defer></script>
+  <script src="app.js?v=20260718-2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <div class="concept-bar">
+    <div class="container concept-bar__inner">
+      <span><strong>Инициативный концепт</strong> · неофициальная версия сайта</span>
+      <span>Данные программы: 14.07.2026</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="7 Вершин — на главную">
+        <img src="assets/logo.svg" width="128" height="61" alt="Клуб 7 Вершин">
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="catalog.html">Поездки</a>
+        <a href="catalog.html?mode=calendar">Календарь</a>
+        <a href="catalog.html?mode=map">Карта</a>
+        <a href="stories.html">Истории</a>
+        <a href="guides.html">Гиды</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74956428866">
+          +7 495 642-88-66
+          <small>Москва · клуб путешественников</small>
+        </a>
+        <button class="btn btn--dark" type="button" data-scroll-to="#finder">Подобрать поездку</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-menu-toggle><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Мобильная навигация">
+      <a href="catalog.html">Поездки</a>
+      <a href="catalog.html?mode=calendar">Календарь</a>
+      <a href="catalog.html?mode=map">Карта</a>
+      <a href="stories.html">Истории</a>
+      <a href="guides.html">Гиды</a>
+    </nav>
+    <div class="mobile-menu__meta">
+      <a href="tel:+74956428866">+7 495 642-88-66</a>
+      <span>Москва · ежедневно</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="container home-hero__grid">
+        <div class="home-hero__copy">
+          <p class="eyebrow">Горный клуб 7 Вершин</p>
+          <h1 class="display-title" id="hero-title">1000 успешных экспедиций с 2005 года</h1>
+          <p class="lead">Восхождения по всему миру — от первой вершины до Эвереста.</p>
+          <div class="hero-actions">
+            <button class="btn" type="button" data-scroll-to="#finder">Найти свою поездку <span aria-hidden="true">↓</span></button>
+            <a class="btn btn--ghost" href="catalog.html?mode=calendar">Ближайшие даты</a>
+          </div>
+          <p class="hero-trust">Выберите маршрут по стране, дате или уровню подготовки</p>
+        </div>
+        <figure class="home-hero__media">
+          <img src="assets/hero-summit-seyfi-2880.jpg?v=20260718-2" width="2880" height="1920" fetchpriority="high" decoding="async" alt="Группа альпинистов поднимается по крутому снежному склону">
+          <span class="hero-route-marker" aria-hidden="true">01</span>
+          <figcaption class="image-caption">Восхождение по снежному склону · фото seyfi durmaz / Pexels</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="quick-paths" aria-label="Быстрые действия для постоянных клиентов">
+      <div class="container">
+        <div class="quick-paths__grid">
+          <a class="quick-path" href="#world">
+            <span><strong>Карта направлений</strong><small>Выбрать регион и увидеть программы</small></span>
+            <span class="quick-path__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="quick-path" href="catalog.html?mode=calendar">
+            <span><strong>Открыть календарь</strong><small>Все даты в одном месте</small></span>
+            <span class="quick-path__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="quick-path" href="catalog.html?mode=guides">
+            <span><strong>Выбрать гида</strong><small>Команда и ближайшие поездки</small></span>
+            <span class="quick-path__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--snow home-map-section" id="world" aria-labelledby="home-map-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Глобус направлений</p>
+            <h2 class="section-title" id="home-map-title">Куда хотите отправиться?</h2>
+            <p class="section-intro">Вращайте глобус и выберите регион: камера приблизится и покажет доступные программы.</p>
+          </div>
+          <a class="btn btn--ghost" href="catalog.html?mode=map">Открыть большую карту</a>
+        </div>
+        <div class="home-map-preview region-map globe-map" data-region-map data-home-region-map>
+          <div class="home-map-preview__plane globe-map__stage" data-map-plane>
+            <div class="globe-map__canvas" data-globe-canvas role="img" aria-label="Интерактивный трёхмерный глобус направлений клуба"></div>
+            <div class="globe-map__fallback" data-globe-fallback>
+              <object class="region-map__object" data-world-map-object data="assets/world-map-robinson.svg" type="image/svg+xml" aria-label="Интерактивная карта направлений клуба"></object>
+            </div>
+          </div>
+          <div class="region-map__status" data-map-hover-label>Наведите на регион</div>
+          <div class="globe-map__hint"><span aria-hidden="true">↔</span> Тяните, чтобы вращать</div>
+          <div class="region-map__flight" aria-hidden="true"></div>
+          <section class="region-scene" data-region-scene hidden aria-live="polite"></section>
+          <div class="home-map-preview__legend"><span>Наведите на страну — она станет синей</span><strong>Красные точки — направления клуба</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="start" aria-labelledby="start-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">С чего начать</p>
+            <h2 class="section-title" id="start-title">Не нужно знать каталог. Расскажите, к чему готовы</h2>
+            <p class="section-intro">Четыре человеческих вопроса вместо десятков внутренних категорий клуба.</p>
+          </div>
+        </div>
+
+        <div class="finder" id="finder" data-trip-finder>
+          <div class="finder-step">
+            <div class="finder-step__heading">
+              <span class="finder-step__number">Шаг 1</span>
+              <h3>Какой у вас опыт?</h3>
+            </div>
+            <div class="choice-group" role="group" aria-label="Опыт">
+              <button class="choice is-selected" type="button" aria-pressed="true" data-choice data-group="experience" data-value="none">Пока никакого</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="experience" data-value="trekking">Ходил в треккинги</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="experience" data-value="first">Бывал до 5000 м</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="experience" data-value="high">Есть высотные восхождения</button>
+            </div>
+          </div>
+
+          <div class="finder-step">
+            <div class="finder-step__heading">
+              <span class="finder-step__number">Шаг 2</span>
+              <h3>Чего хочется?</h3>
+            </div>
+            <div class="choice-group" role="group" aria-label="Цель поездки">
+              <button class="choice is-selected" type="button" aria-pressed="true" data-choice data-group="goal" data-value="summit">Первая вершина</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="goal" data-value="trek">Красивый треккинг</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="goal" data-value="prepare">Горная школа</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="goal" data-value="expedition">Большая экспедиция</button>
+            </div>
+          </div>
+
+          <div class="finder-step">
+            <div class="finder-step__heading">
+              <span class="finder-step__number">Шаг 3</span>
+              <h3>Когда удобно?</h3>
+            </div>
+            <div class="choice-group" role="group" aria-label="Месяц">
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="month" data-value="july">Июль</button>
+              <button class="choice is-selected" type="button" aria-pressed="true" data-choice data-group="month" data-value="august">Август</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="month" data-value="any">В ближайшие 3 месяца</button>
+            </div>
+          </div>
+
+          <div class="finder-step">
+            <div class="finder-step__heading">
+              <span class="finder-step__number">Шаг 4</span>
+              <h3>Сколько есть времени?</h3>
+            </div>
+            <div class="choice-group" role="group" aria-label="Длительность">
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="maxdays" data-value="7">До 7 дней</button>
+              <button class="choice is-selected" type="button" aria-pressed="true" data-choice data-group="maxdays" data-value="10">8–10 дней</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="maxdays" data-value="16">11–16 дней</button>
+              <button class="choice" type="button" aria-pressed="false" data-choice data-group="maxdays" data-value="30">Больше 16 дней</button>
+            </div>
+          </div>
+
+          <div class="finder-footer">
+            <p>Сейчас подходит: <strong><span data-finder-count>3</span> поездки</strong></p>
+            <button class="btn" type="button" data-finder-submit>Показать подходящие поездки <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--snow" aria-labelledby="trips-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Ближайшие поездки</p>
+            <h2 class="section-title" id="trips-title">Не просто картинка. Всё для первого решения</h2>
+          </div>
+          <a class="text-link" href="catalog.html">Все поездки <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="trip-grid" data-featured-trips aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section--night" aria-labelledby="live-title">
+      <div class="container">
+        <div class="live-feature">
+          <figure class="live-feature__media">
+            <img src="assets/elbrus-120905.jpg" width="1024" height="576" alt="Участники поднимаются по снежному склону в свете восхода">
+            <span class="live-badge">Свежий отчёт</span>
+            <figcaption class="image-caption">Иллюстрация из галереи программы; сюжет отчёта опубликован 13.07.2026</figcaption>
+          </figure>
+          <div class="live-feature__content">
+            <p class="eyebrow eyebrow--light">Сейчас на Эльбрусе</p>
+            <h2 id="live-title">«Аккордина» начала акклиматизацию на Чегете</h2>
+            <p class="live-meta">13 июля 2026 · гид Дмитрий Семенов · первый день</p>
+            <blockquote>Новости становятся не отдельным архивом, а живым доказательством того, как проходит поездка прямо сейчас.</blockquote>
+            <div class="expedition-progress" aria-label="Прогресс экспедиции">
+              <span class="is-done">Приезд</span>
+              <span class="is-current">Акклиматизация</span>
+              <span>Подготовка</span>
+              <span>Вершина</span>
+            </div>
+            <div class="hero-actions">
+              <a class="btn btn--light" href="https://7vershin.ru/news/all/item_20241/" target="_blank" rel="noreferrer">Читать отчёт</a>
+              <a class="btn btn--ghost" href="elbrus.html" style="color:#fff;border-color:#79abc4">Программа Эльбруса</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="path-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Путь участника</p>
+            <h2 class="section-title" id="path-title">У каждой большой цели есть понятный первый шаг</h2>
+            <p class="section-intro">Не жёсткая воронка, а карта развития — можно начать там, где вы сейчас.</p>
+          </div>
+        </div>
+        <div class="path-steps">
+          <article class="path-step">
+            <small>Уровень 01</small>
+            <h3>Начать</h3>
+            <p>Треккинг, горная школа или первая доступная вершина.</p>
+            <a class="text-link" href="catalog.html?experience=none">Варианты уровня <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="path-step">
+            <small>Уровень 02</small>
+            <h3>Подняться выше</h3>
+            <p>Эльбрус, Килиманджаро и первые высотные проекты.</p>
+            <a class="text-link" href="elbrus.html">Открыть Эльбрус <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="path-step">
+            <small>Уровень 03</small>
+            <h3>Собрать проект</h3>
+            <p>Семь вершин, вулканы или двенадцать гор за год.</p>
+            <a class="text-link" href="catalog.html?mode=projects">Проекты клуба <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="path-step">
+            <small>Уровень 04</small>
+            <h3>Большая экспедиция</h3>
+            <p>Семитысячники, восьмитысячники и полюса.</p>
+            <a class="text-link" href="catalog.html?goal=expedition">Смотреть экспедиции <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--snow" id="guides" aria-labelledby="guide-title">
+      <div class="container">
+        <div class="guide-feature">
+          <div class="guide-feature__portrait">
+            <img src="assets/guide-semenov.jpg" width="1024" height="1536" alt="Гид Дмитрий Семенов в экспедиционной куртке">
+          </div>
+          <div class="guide-feature__content">
+            <p class="eyebrow">Люди клуба</p>
+            <h2 id="guide-title">Дмитрий Семенов</h2>
+            <p class="guide-role">Гид ближайших программ Эльбруса</p>
+            <blockquote class="guide-quote">
+              «Потому что уверена в этом человеке на 1000%»
+              <cite>Ольга Седлова · отзыв от 29.06.2026</cite>
+            </blockquote>
+            <div class="hero-actions">
+              <a class="btn" href="https://7vershin.ru/guides/88/" target="_blank" rel="noreferrer">Профиль гида</a>
+              <a class="btn btn--ghost" href="catalog.html?guide=Дмитрий%20Семенов">Поездки с Дмитрием</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="safety-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Безопасность без лозунгов</p>
+            <h2 class="section-title" id="safety-title">До заявки отвечаем на сложные вопросы</h2>
+          </div>
+        </div>
+        <div class="safety-grid">
+          <article class="safety-card">
+            <span class="safety-card__number">01</span>
+            <h3>Кто принимает решение о вершине?</h3>
+            <p>Решение о начале и прекращении штурма принимает гид. Это правило программы, а не мелкий текст после оплаты.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-card__number">02</span>
+            <h3>Что будет при плохой погоде?</h3>
+            <p>В восьмидневном маршруте предусмотрен резервный день. План меняется по условиям, а вершина не обещается любой ценой.</p>
+          </article>
+          <article class="safety-card">
+            <span class="safety-card__number">03</span>
+            <h3>Как устроена страховка?</h3>
+            <p>Нужна специальная альпинистская страховка с поиском, спасработами и вертолётной эвакуацией.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stories" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Истории людей</p>
+            <h2 class="section-title" id="stories-title">Настоящий контент уже есть. Связываем его с поездкой</h2>
+          </div>
+        </div>
+        <div class="story-grid">
+          <article class="story-main">
+            <img src="assets/elbrus-714.jpg" width="1024" height="768" alt="Двое участников идут по снежному склону Эльбруса">
+            <div class="story-content">
+              <p class="eyebrow eyebrow--light">После спуска</p>
+              <h3>«Я забронировал следующую поездку»</h3>
+              <p>Иван Сигида о восхождении с Евгением Федюниным · 28.06.2026</p>
+              <a class="btn btn--light" href="https://7vershin.ru/reviews/object_5/#comment_1960" target="_blank" rel="noreferrer">Читать отзыв</a>
+            </div>
+          </article>
+          <div class="story-side">
+            <article class="story-small">
+              <img src="assets/elbrus-88102.jpg" width="864" height="1152" alt="Группа в ярких куртках поднимается по Эльбрусу">
+              <div class="story-content">
+                <p class="eyebrow eyebrow--light">Люди</p>
+                <h3>Спокойствие и безопасность</h3>
+                <a class="text-link" href="https://7vershin.ru/reviews/object_5/#comment_1957" target="_blank" rel="noreferrer" style="color:#fff">Отзыв Таисии <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+            <article class="story-small">
+              <img src="assets/elbrus-686.jpg" width="1023" height="682" alt="Заснеженный массив Эльбруса на фоне голубого неба">
+              <div class="story-content">
+                <p class="eyebrow eyebrow--light">Маршрут</p>
+                <h3>Первая большая вершина</h3>
+                <a class="text-link" href="elbrus.html" style="color:#fff">Смотреть программу <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="consultation">
+          <div>
+            <h2>Не знаете, с чего начать?</h2>
+            <p>Менеджер поможет сопоставить опыт, сроки и цель — без обещания вершины и без давления.</p>
+          </div>
+          <button class="btn btn--light" type="button" data-scroll-to="#finder">Обсудить первую вершину</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" width="142" height="68" alt="Клуб 7 Вершин">
+          <p>Инициативный концепт редизайна. Реальные материалы используются исключительно для демонстрации идеи.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Поездки</h2>
+          <a href="catalog.html">Все программы</a>
+          <a href="catalog.html?mode=calendar">Календарь</a>
+          <a href="catalog.html?mode=projects">Проекты клуба</a>
+        </div>
+        <div class="footer-col">
+          <h2>Клуб</h2>
+          <a href="#guides">Гиды</a>
+          <a href="#stories">Истории</a>
+          <a href="#safety-title">Безопасность</a>
+        </div>
+        <div class="footer-col">
+          <h2>Контакты</h2>
+          <a href="tel:+74956428866">+7 495 642-88-66</a>
+          <a href="mailto:info@7vershin.ru">info@7vershin.ru</a>
+          <span>Москва</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year></span> Концепт для портфолио</span>
+        <span>Не является официальным сайтом или публичной офертой</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

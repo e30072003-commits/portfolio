@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-course]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-course]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));document.querySelectorAll('[data-course-panel]').forEach(p=>p.hidden=p.dataset.coursePanel!==button.dataset.course)}));

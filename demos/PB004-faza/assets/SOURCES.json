@@ -1,0 +1,21 @@
+{
+  "accessed_at": "2026-10-17T08:55:48.703Z",
+  "copyright": "Copyright2022 The Unbounded Project Authors",
+  "repository": "https://github.com/googlefonts/unbounded",
+  "distribution_repository": "https://github.com/google/fonts/tree/main/ofl/unbounded",
+  "license": "SIL Open Font License1.1",
+  "assets": [
+    {
+      "path": "assets/Unbounded-Variable.ttf",
+      "primary_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/unbounded/Unbounded%5Bwght%5D.ttf",
+      "bytes": 778272,
+      "sha256": "323b511be380c8d474ef030686b71aedde501f8d9cd46da558b7c40454372c3f"
+    },
+    {
+      "path": "assets/OFL.txt",
+      "primary_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/unbounded/OFL.txt",
+      "bytes": 4392,
+      "sha256": "31e5d4e83955e7103c34570dd49b0570ef490800bd65b42923c0dd02445263b3"
+    }
+  ]
+}

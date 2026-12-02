@@ -1,0 +1,12 @@
+{
+  "dmitry": "../?project=dmitry",
+  "peredacha": "peredacha/index.html",
+  "hr-dashboard": "../?project=hr-dashboard",
+  "family-budget": "../?project=family-budget",
+  "voice-planner": "../?project=voice-planner",
+  "cleaning-profit": "cleaning-profit/index.html?example=1",
+  "cleaning-booking": "../?project=cleaning-booking",
+  "dom-site": "dom-site/index.html",
+  "oek-site": "../?project=oek-site",
+  "freedom": "../?project=freedom"
+}

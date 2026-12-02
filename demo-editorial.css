@@ -1,0 +1,3 @@
+/* Artifact brands retain their original typography; case titles live in the catalog. */
+.portfolio-study-note{overflow-wrap:normal}
+@media(max-width:640px){.portfolio-study-note{font-size:12px!important;padding:10px 16px!important}}

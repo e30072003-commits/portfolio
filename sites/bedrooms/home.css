@@ -1,0 +1,7 @@
+html{scroll-behavior:smooth;background:#fff;color:#152434}
+body{margin:0;font-family:Onest,"Segoe UI",sans-serif}
+[hidden]{display:none!important}
+.t-rec{margin:0;padding:0}
+.bedrooms-v17-info [data-factory-guide]{margin:12px 0 0 14px}
+@media(max-width:700px){.bedrooms-v17-info [data-factory-guide]{display:block;margin:12px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

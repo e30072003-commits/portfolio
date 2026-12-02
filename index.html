@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head><meta name="referrer" content="no-referrer">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f5ee"><meta name="color-scheme" content="light">
+  <meta name="description" content="Сайты и приложения Егора Арлачева. Каталог мебели BEDROOMS, аэройога Ксении, горные экспедиции и другие работы. Отдельная подборка презентаций">
+  <title>Егор Арлачев | Сайты и приложения</title>
+  <link rel="icon" type="image/svg+xml" href="media/ea-favicon.svg?v=mobile7"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css?v=mobile7"><link rel="stylesheet" href="refined.css?v=mobile7"><link rel="stylesheet" href="manual-ribbon.css?v=mobile7"><link rel="stylesheet" href="covers.css?v=mobile7">
+  <link rel="stylesheet" href="december.css">
+  <script defer src="vendor/gsap.min.js"></script><script defer src="vendor/lucide.min.js"></script><script defer src="cylinder.js?v=mobile7"></script><script defer src="cover-design.js?v=mobile7"></script><script defer src="app.js?v=mobile7"></script><script defer src="privacy-choice.js?v=mobile7"></script>
+</head>
+<body>
+  <a class="skip" href="#work">Перейти к работам</a>
+  <header class="header">
+    <a class="identity" href="./" aria-label="Егор Арлачев, главная"><img class="monogram" src="media/ea.svg?v=mobile7" width="132" height="80" alt=""><span>Егор Арлачев<small>Дизайнер и разработчик</small></span></a>
+    <nav aria-label="Основная навигация"><a href="#work">Сайты и приложения</a><a href="presentations/">Презентации</a><a href="#about">Обо мне</a></nav>
+    <a class="mobile-slides" href="presentations/">Презентации</a>
+    <a class="write" href="https://t.me/process_3" target="_blank" rel="noopener noreferrer">Написать мне</a>
+  </header>
+  <main>
+    <section class="hero" id="work" aria-labelledby="hero-title">
+      <div class="hero-copy"><h1 id="hero-title">Сайты и приложения</h1><p>Меня зовут Егор, и это мои работы!</p></div>
+      <div class="project-ribbon" id="project-ribbon" role="region" aria-label="Галерея проектов. Перетащите работы, используйте горизонтальный жест или кнопки" tabindex="0"><div id="windows" class="windows"><p class="loading">Загружаю работы</p></div></div>
+      <div class="ribbon-toolbar">
+        <div class="ribbon-controls"><button class="icon-button" id="previous" aria-label="Предыдущая работа"><i data-lucide="chevron-left"></i></button><button class="icon-button" id="next" aria-label="Следующая работа"><i data-lucide="chevron-right"></i></button></div>
+        <button id="open-selected" class="selected-project"><span id="selected-name">Каталог мебели BEDROOMS</span><span class="selected-action">Смотреть проект</span></button>
+        <p id="counter" class="counter" aria-label="Положение в галерее"></p>
+      </div>
+      <div class="filters" role="group" aria-label="Выбор работ в галерее"><button data-filter="featured" aria-pressed="true">Избранное</button><button data-filter="sites" aria-pressed="false">Сайты</button><button data-filter="apps" aria-pressed="false">Приложения</button></div>
+      <noscript><p class="no-script">Для интерактивной галереи нужен JavaScript. <a href="https://t.me/portfolio_Arlachev">Работы можно посмотреть в Telegram</a></p></noscript>
+    </section>
+    <section class="catalog" aria-label="Полный каталог работ">
+      <button id="catalog-toggle" class="catalog-toggle" aria-expanded="false" aria-controls="catalog-panel"><strong>Все работы</strong><span id="catalog-total"></span><span class="catalog-symbol" aria-hidden="true">+</span></button>
+      <div id="catalog-panel" hidden><div class="catalog-bar"><label><span class="sr-only">Поиск по работам</span><input id="catalog-search" type="search" placeholder="Название, тема или задача" autocomplete="off"></label><p id="catalog-count" aria-live="polite"></p></div><div class="catalog-grid" id="catalog-grid"></div><p class="catalog-empty" id="catalog-empty" hidden>Не нашлось такого проекта. Попробуйте другое слово</p><button id="catalog-more" class="catalog-more">Показать ещё</button></div>
+    </section>
+    <section class="slide-feature" aria-labelledby="slides-heading">
+      <a href="presentations/" class="slide-feature-link"><div class="slide-feature-copy"><h2 id="slides-heading">Презентации</h2><p>Городские экскурсии, свет в кампусе и лес под микроскопом</p><span class="slide-feature-action">Листать подборку</span></div><div class="slide-feature-art" aria-hidden="true"><img src="edition/slide-back.webp" loading="lazy" alt="" width="780" height="439"><img src="edition/slide-front.webp" loading="lazy" alt="" width="780" height="439"></div></a>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="portrait"><img src="media/egor.webp" width="1800" height="1202" alt="Егор Арлачев" loading="lazy"></div>
+      <div class="about-copy"><h2 id="about-title">Привет!</h2><p>Делаю сайты, презентации и другие цифровые продукты. Занимаюсь этим с 2018 года. Здесь мои проекты и авторские концепты</p><p>Расскажите, что хотите сделать. Помогу собрать идею, продумать детали и довести всё до готового проекта!</p><a class="write telegram-contact" href="https://t.me/process_3" target="_blank" rel="noopener noreferrer"><i data-lucide="messages-square" aria-hidden="true"></i>Написать в Telegram</a><p class="about-ps"><span>P. S.</span> А ещё я работаю корреспондентом в одной из лучших PR-служб энергетики. Создал 100+ сюжетов и подготовил тысячи материалов. Поэтому с креативом и контентом я «на ты»!</p></div>
+    </section>
+  </main>
+  <footer><div class="footer-main"><span>Егор Арлачев · 2026</span><a class="telegram-channel" href="https://t.me/portfolio_Arlachev" target="_blank" rel="noopener noreferrer"><i data-lucide="messages-square" aria-hidden="true"></i><span>Мой Telegram-канал<small>Новые работы и то, как я их делаю</small></span></a></div><div class="legal-links"><a href="privacy.html">Конфиденциальность</a><a href="storage.html">Cookie и локальное хранение</a><a href="terms.html">Об использовании сайта</a><button class="privacy-reopen" type="button">Настройки cookie</button></div></footer>
+  <dialog id="case-dialog" aria-labelledby="case-title">
+    <div class="case-nav"><button id="case-close" class="back"><i data-lucide="chevron-left"></i>К работам</button><span id="case-kind"></span><button id="share" class="icon-button" aria-label="Скопировать ссылку на проект"><i data-lucide="link"></i></button></div>
+    <div class="case-body"><div class="case-heading"><div><p id="case-subtitle"></p><h2 id="case-title"></h2></div><a id="case-demo" class="write" target="_blank" rel="noopener noreferrer">Открыть проект</a></div>
+      <div class="case-image-wrap"><img id="case-image" alt=""></div>
+      <p class="case-caption" id="case-caption"></p><div class="gallery-controls"><button class="icon-button" id="image-previous" aria-label="Предыдущий экран"><i data-lucide="chevron-left"></i></button><div id="thumbnails" aria-label="Выбор экрана"></div><span id="image-counter"></span><button class="icon-button" id="image-next" aria-label="Следующий экран"><i data-lucide="chevron-right"></i></button></div>
+      <a id="full-image" class="full-image" target="_blank" rel="noopener noreferrer">Открыть изображение крупнее</a>
+      <section id="case-video-wrap" class="case-video-wrap" hidden><div class="video-heading"><h3>Видео по проекту</h3><div id="video-choices" aria-label="Формат видео"></div></div><video id="case-video" controls playsinline preload="none"></video></section>
+      <div class="case-description"><div><h3>Задача</h3><p id="case-task"></p></div><div><h3>Что получилось</h3><p id="case-solution"></p></div></div>
+      <div class="case-bottom"><a id="case-story" class="full-image" hidden>Посмотреть разбор</a><a id="case-external" class="full-image" hidden target="_blank" rel="noopener noreferrer">Внешняя версия</a><a id="case-contact" class="write" target="_blank" rel="noopener noreferrer">Обсудить похожий проект</a><button id="case-next" class="next-project">Следующая работа<span></span><i data-lucide="chevron-right"></i></button></div>
+    </div>
+  </dialog>
+  <p class="toast" role="status" aria-live="polite"></p>
+</body>
+</html>

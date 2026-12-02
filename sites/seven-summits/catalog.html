@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Концепт каталога поездок Клуба 7 Вершин — понятный выбор по опыту, цели и срокам.">
+  <meta name="theme-color" content="#111719">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Каталог поездок — концепт 7 Вершин</title>
+  <link rel="stylesheet" href="styles.css?v=20260718-2">
+  <script src="data.js?v=20260718-2" defer></script>
+  <script src="app.js?v=20260718-2" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержимому</a>
+
+  <div class="concept-bar">
+    <div class="container concept-bar__inner">
+      <span><strong>Инициативный концепт</strong> · неофициальная версия сайта</span>
+      <span>Демонстрационный каталог · 14.07.2026</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="7 Вершин — на главную">
+        <img src="assets/logo.svg" width="128" height="61" alt="Клуб 7 Вершин">
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="catalog.html" aria-current="page">Поездки</a>
+        <a href="catalog.html?mode=calendar">Календарь</a>
+        <a href="catalog.html?mode=map">Карта</a>
+        <a href="stories.html">Истории</a>
+        <a href="guides.html">Гиды</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74956428866">
+          +7 495 642-88-66
+          <small>Москва · клуб путешественников</small>
+        </a>
+        <a class="btn btn--dark" href="index.html#finder">Подобрать поездку</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Открыть меню" data-menu-toggle><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Мобильная навигация">
+      <a href="catalog.html">Поездки</a>
+      <a href="catalog.html?mode=calendar">Календарь</a>
+      <a href="catalog.html?mode=map">Карта</a>
+      <a href="stories.html">Истории</a>
+      <a href="guides.html">Гиды</a>
+    </nav>
+    <div class="mobile-menu__meta">
+      <a href="tel:+74956428866">+7 495 642-88-66</a>
+      <span>Москва · ежедневно</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="catalog-hero" aria-labelledby="catalog-title">
+      <div class="container">
+        <ol class="breadcrumb" aria-label="Хлебные крошки">
+          <li><a href="index.html">Главная</a></li>
+          <li aria-current="page">Поездки</li>
+        </ol>
+        <div class="catalog-hero__top">
+          <div>
+            <p class="eyebrow" data-catalog-kicker>73 программы на действующем сайте</p>
+            <h1 class="page-title" id="catalog-title" data-catalog-title>Найдите поездку, к которой готовы сейчас</h1>
+            <p class="lead" data-catalog-lead>По опыту, цели и времени — а не по внутренней структуре каталога.</p>
+          </div>
+          <aside class="catalog-hero__aside">
+            <strong>О демонстрационных данных</strong>
+            <p data-mode-note>В прототипе показаны подтверждённые даты одной флагманской программы. В рабочем сайте сюда подключается полный каталог CMS.</p>
+          </aside>
+        </div>
+        <nav class="catalog-modes" aria-label="Режим каталога">
+          <a class="mode-tab" href="index.html#finder">Подбор для меня</a>
+          <a class="mode-tab is-active" href="catalog.html" aria-current="page">Все программы</a>
+          <a class="mode-tab" href="catalog.html?mode=calendar">Календарь</a>
+          <a class="mode-tab" href="catalog.html?mode=map">По карте</a>
+          <a class="mode-tab" href="catalog.html?mode=guides">Выбрать гида</a>
+          <a class="mode-tab" href="catalog.html?mode=projects">Проекты клуба</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="catalog-summary" aria-label="Активные условия поиска" data-list-only>
+      <div class="container catalog-summary__inner">
+        <div>
+          <p class="eyebrow" style="margin-bottom:8px">Ваш выбор</p>
+          <div class="active-chips" data-active-chips></div>
+        </div>
+        <button class="text-link" type="button" data-reset-catalog>Сбросить всё <span aria-hidden="true">×</span></button>
+      </div>
+    </section>
+
+    <section class="mode-view mode-view--calendar" data-mode-view="calendar" hidden aria-labelledby="calendar-view-title">
+      <div class="container">
+        <div class="calendar-shell">
+          <div class="calendar-toolbar">
+            <div>
+              <p class="eyebrow">Ближайшие заезды</p>
+              <h2 id="calendar-view-title">Календарь групп и экспедиций</h2>
+            </div>
+            <div class="calendar-months" role="group" aria-label="Месяц">
+              <button class="calendar-month is-active" type="button" data-calendar-month="2026-07" aria-pressed="true">Июль</button>
+              <button class="calendar-month" type="button" data-calendar-month="2026-08" aria-pressed="false">Август</button>
+            </div>
+          </div>
+          <div class="calendar-layout">
+            <div class="month-calendar" data-month-calendar aria-label="Календарная сетка"></div>
+            <div class="departure-agenda">
+              <div class="departure-agenda__head">
+                <span data-calendar-label>Июль 2026</span>
+                <small>Дата, цена и гид относятся к конкретному заезду</small>
+              </div>
+              <div data-calendar-agenda></div>
+            </div>
+          </div>
+          <p class="mode-data-note">В концепте показаны подтверждённые даты программы Эльбруса. В рабочем сайте здесь отображается полный календарь CMS.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-view mode-view--map" data-mode-view="map" hidden aria-labelledby="map-view-title">
+      <div class="container">
+        <div class="map-explorer" data-map-explorer>
+          <div class="map-stage" data-map-stage>
+            <div class="map-stage__head">
+              <div>
+                <p class="eyebrow">География клуба · 360°</p>
+                <h2 id="map-view-title">От мира — к стране, горе и программе</h2>
+              </div>
+              <button class="map-back" type="button" data-map-back hidden>← Весь мир</button>
+            </div>
+            <div class="world-map region-map globe-map" data-world-map data-region-map aria-label="Интерактивный глобус направлений">
+              <div class="world-map__plane globe-map__stage" data-map-plane>
+                <div class="globe-map__canvas" data-globe-canvas role="img" aria-label="Интерактивный трёхмерный глобус направлений клуба"></div>
+                <div class="globe-map__fallback" data-globe-fallback>
+                  <object class="region-map__object" data-world-map-object data="assets/world-map-robinson.svg" type="image/svg+xml" aria-label="Карта мира с интерактивными регионами"></object>
+                </div>
+              </div>
+              <div class="region-map__status" data-map-hover-label>Наведите на регион</div>
+              <div class="globe-map__hint"><span aria-hidden="true">↔</span> Вращайте глобус</div>
+              <div class="region-map__flight" aria-hidden="true"></div>
+              <section class="region-scene" data-region-scene hidden aria-live="polite"></section>
+            </div>
+            <p class="map-instruction">Вращайте глобус мышью или пальцем. При наведении подсвечивается одна страна; после нажатия камера переносит к направлениям и программам региона.</p>
+          </div>
+          <aside class="map-destinations" aria-live="polite">
+            <p class="eyebrow" data-map-kicker>Интерактивный глобус</p>
+            <h2 data-map-title>Выберите регион</h2>
+            <p data-map-copy>Знакомая география стала объёмной: вращайте мир, выбирайте регион и переходите к реальным программам клуба.</p>
+            <div class="map-destination-list" data-map-destination-list></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-view mode-view--guides" data-mode-view="guides" hidden aria-labelledby="guides-view-title">
+      <div class="container mode-showcase">
+        <div class="mode-showcase__head">
+          <div>
+            <p class="eyebrow">Команда клуба</p>
+            <h2 id="guides-view-title">С кем вы хотите пойти?</h2>
+            <p>Сначала выберите человека — затем посмотрите его ближайшие программы и даты.</p>
+          </div>
+          <a class="btn btn--ghost" href="guides.html">Вся команда</a>
+        </div>
+        <div class="guide-mode-grid">
+          <article class="guide-mode-card">
+            <img src="assets/guide-semenov.jpg" width="1024" height="1536" alt="Гид Дмитрий Семенов">
+            <div><p class="eyebrow">Ближайший заезд · 19 июля</p><h3>Дмитрий Семенов</h3><p>Эльбрус с юга · Комфорт</p><a class="text-link" href="catalog.html?guide=Дмитрий%20Семенов">Показать поездки <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="guide-mode-card">
+            <img src="assets/guide-dorozhukov.jpg" width="1024" height="1536" alt="Гид Александр Дорожуков">
+            <div><p class="eyebrow">Ближайший заезд · 26 июля</p><h3>Александр Дорожуков</h3><p>Эльбрус с юга · Комфорт</p><a class="text-link" href="catalog.html?guide=Александр%20Дорожуков">Показать поездки <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="guide-mode-card">
+            <img src="assets/guide-bushuev.jpg" width="1024" height="1536" alt="Гид Георгий Бушуев">
+            <div><p class="eyebrow">Ближайший заезд · 9 августа</p><h3>Георгий Бушуев</h3><p>Эльбрус с юга · Комфорт</p><a class="text-link" href="catalog.html?guide=Георгий%20Бушуев">Показать поездки <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-view mode-view--projects" data-mode-view="projects" hidden aria-labelledby="projects-view-title">
+      <div class="container mode-showcase">
+        <div class="mode-showcase__head">
+          <div>
+            <p class="eyebrow">Большие цели</p>
+            <h2 id="projects-view-title">Проекты клуба</h2>
+            <p>Не отдельные поездки, а серии маршрутов, которые проходят шаг за шагом.</p>
+          </div>
+        </div>
+        <div class="project-mode-grid">
+          <a class="project-mode-card" href="catalog.html?goal=summit">
+            <img src="assets/region-asia.jpg" width="1024" height="768" alt="Высокие горы Азии">
+            <span><small>7 континентов</small><strong>Семь вершин</strong><em>Высшие точки мира</em></span>
+          </a>
+          <a class="project-mode-card" href="catalog.html?mode=map&region=africa">
+            <img src="assets/region-africa.jpg" width="1024" height="768" alt="Вулканический пейзаж Африки">
+            <span><small>Вулканические маршруты</small><strong>Семь вулканов</strong><em>От Килиманджаро до Охос-дель-Саладо</em></span>
+          </a>
+          <a class="project-mode-card" href="catalog.html?mode=map&region=antarctica">
+            <img src="assets/region-antarctica.jpg" width="1024" height="768" alt="Ледяной ландшафт Антарктиды">
+            <span><small>Экспедиции</small><strong>Полюса</strong><em>Арктика и Антарктида</em></span>
+          </a>
+          <a class="project-mode-card" href="catalog.html?experience=none">
+            <img src="assets/region-south-america.jpg" width="1024" height="768" alt="Горный треккинг в Южной Америке">
+            <span><small>Без обязательного восхождения</small><strong>Треккинги</strong><em>Большие маршруты пешком</em></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container catalog-layout" data-mode-view="list">
+      <form class="filter-panel" data-catalog-filters aria-label="Фильтры каталога">
+        <div class="filter-panel__head">
+          <h2>Фильтры</h2>
+          <button class="filter-close" type="button" aria-label="Закрыть фильтры" data-close-filters>×</button>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-experience">Опыт</label>
+          <select id="filter-experience" name="experience">
+            <option value="all">Любой опыт</option>
+            <option value="none">Пока без опыта</option>
+            <option value="first">Есть горный опыт</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-goal">Формат</label>
+          <select id="filter-goal" name="goal">
+            <option value="all">Все форматы</option>
+            <option value="summit">Восхождение</option>
+            <option value="prepare">Подготовка</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-month">Когда</label>
+          <select id="filter-month" name="month">
+            <option value="all">Любой месяц</option>
+            <option value="july">Июль 2026</option>
+            <option value="august">Август 2026</option>
+            <option value="any">По договорённости</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-days">Длительность</label>
+          <select id="filter-days" name="maxdays">
+            <option value="all">Любая</option>
+            <option value="1">1 день</option>
+            <option value="7">До 7 дней</option>
+            <option value="10">До 10 дней</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label for="filter-guide">Гид</label>
+          <select id="filter-guide" name="guide">
+            <option value="all">Любой гид</option>
+            <option value="Дмитрий Семенов">Дмитрий Семенов</option>
+            <option value="Александр Дорожуков">Александр Дорожуков</option>
+            <option value="Георгий Бушуев">Георгий Бушуев</option>
+          </select>
+        </div>
+
+        <div class="filter-panel__footer">
+          <button class="btn btn--wide" type="button" data-close-filters>Показать результаты</button>
+          <button class="btn btn--ghost btn--wide" type="reset">Сбросить фильтры</button>
+        </div>
+        <p class="filter-note">В production-фильтры синхронизируются с URL и данными CMS. Сейчас это интерактивная демонстрация.</p>
+      </form>
+
+      <section aria-labelledby="results-title">
+        <div class="results-toolbar">
+          <h2 id="results-title"><span data-result-count>0 поездок</span></h2>
+          <div class="results-tools">
+            <label class="sr-only" for="sort">Сортировка</label>
+            <select id="sort">
+              <option>Сначала ближайшие</option>
+              <option>Сначала дешевле</option>
+              <option>По длительности</option>
+              <option>По высоте</option>
+            </select>
+            <button class="btn btn--ghost filter-mobile-trigger" type="button" aria-expanded="false" data-open-filters>Фильтры · <span data-filter-total>0</span></button>
+          </div>
+        </div>
+
+        <div class="results-hint" data-result-hint hidden>
+          <strong>Точного совпадения нет — показываем ближайшие варианты.</strong>
+          <span>Карточки остаются видимыми, а отличающийся параметр можно изменить в фильтрах.</span>
+        </div>
+
+        <p class="sr-only" aria-live="polite" data-result-live></p>
+        <div class="catalog-results" data-catalog-results></div>
+
+        <div class="empty-state" data-empty-state hidden>
+          <p class="eyebrow">Ничего не пропало</p>
+          <h2>По этим условиям нет готовой программы</h2>
+          <p>Можно убрать один фильтр или обсудить индивидуальный маршрут с менеджером.</p>
+          <button class="btn" type="button" data-reset-catalog>Сбросить фильтры</button>
+        </div>
+
+        <aside class="catalog-help">
+          <div>
+            <h2>Не нашли подходящее?</h2>
+            <p>Сопоставим опыт, сроки и цель — и честно скажем, если сначала нужна подготовка.</p>
+          </div>
+          <a class="btn btn--dark" href="index.html#finder">Обсудить маршрут</a>
+        </aside>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" width="142" height="68" alt="Клуб 7 Вершин">
+          <p>Инициативный концепт редизайна. Реальные материалы используются исключительно для демонстрации идеи.</p>
+        </div>
+        <div class="footer-col">
+          <h2>Поездки</h2>
+          <a href="catalog.html">Все программы</a>
+          <a href="catalog.html?mode=calendar">Календарь</a>
+          <a href="catalog.html?mode=projects">Проекты клуба</a>
+        </div>
+        <div class="footer-col">
+          <h2>Клуб</h2>
+          <a href="index.html#guides">Гиды</a>
+          <a href="index.html#stories">Истории</a>
+          <a href="elbrus.html#safety">Безопасность</a>
+        </div>
+        <div class="footer-col">
+          <h2>Контакты</h2>
+          <a href="tel:+74956428866">+7 495 642-88-66</a>
+          <a href="mailto:info@7vershin.ru">info@7vershin.ru</a>
+          <span>Москва</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-current-year></span> Концепт для портфолио</span>
+        <span>Не является официальным сайтом или публичной офертой</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
