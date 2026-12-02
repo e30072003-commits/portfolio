@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f3f6f4" />
+  <meta name="description" content="PULSE OPS: операционная платформа для распределённых команд, задач и рисков" />
+  <title>План смены и загрузка команды</title>
+  <link rel="icon" href="/portfolio/media/ea.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/portfolio/demos/legacy-shared/fonts.css" />
+  <link rel="stylesheet" href="/portfolio/demos/catalog-pulse-ops/styles.css" />
+<link rel="stylesheet" href="/portfolio/demo-editorial.css"></head>
+<body data-view="site" data-editorial-demo="catalog-pulse-ops"><aside class="portfolio-study-note" style="padding:12px 20px;font:14px/1.45 sans-serif;background:#f2f5ee;color:#214b36;text-align:center">Самостоятельный концепт, не работа для действующей компании · Данные и цены демонстрационные</aside>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header" data-site-header>
+    <a class="brand" href="#top" aria-label="PULSE OPS, наверх">
+      <span class="brand-signal" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><b>PULSE</b><small>OPS</small></span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <a href="#system">Как работает</a>
+      <a href="#pricing">Тариф</a>
+    </nav>
+    <div class="header-live"><i aria-hidden="true"></i><span>Система в норме</span><time data-clock>09:41:26</time></div>
+    <button class="header-action" type="button" data-open-onboarding>Запустить смену </button>
+  </header>
+
+  <main id="main" class="site-main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="pulse-canvas" data-pulse-canvas aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span>12 площадок</span><span>84 сотрудника</span><span>Одна смена</span></p>
+        <h1 id="hero-title">Команда<br />держит <em>ритм</em></h1>
+        <p class="hero-lead">PULSE OPS собирает задачи, риски и решения в одном живом контуре. Видно, где работа идёт по плану, а где уже нужен человек</p>
+        <div class="hero-actions">
+          <button class="primary-action" type="button" data-open-onboarding>Запустить live-сценарий <i data-lucide="play" aria-hidden="true"></i></button>
+          <button class="text-action" type="button" data-open-demo>Сразу в рабочий стол <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        </div>
+      </div>
+
+      <div class="hero-stream" aria-label="Текущие события">
+        <div class="stream-head"><span>Live / сегодня</span><b>08:00: 20:00</b></div>
+        <ol>
+          <li><time>09:38</time><i class="is-ok"></i><span><b>Сокол</b> Открытие завершено</span></li>
+          <li><time>09:32</time><i class="is-warning"></i><span><b>Речной</b> Поставка +38 мин</span></li>
+          <li><time>09:17</time><i class="is-risk"></i><span><b>Южная</b> Температура 12°C</span></li>
+          <li><time>08:56</time><i class="is-ok"></i><span><b>Центр</b> Чек-лист принят</span></li>
+        </ol>
+      </div>
+
+      <div class="hero-status" aria-label="Сводка смены">
+        <div><span>В работе</span><strong>37</strong></div>
+        <div><span>Под риском</span><strong class="is-coral">04</strong></div>
+        <div><span>В срок</span><strong>92%</strong></div>
+      </div>
+      <p class="hero-footnote">Сигнал проходит через всю систему <i data-lucide="arrow-down" aria-hidden="true"></i></p>
+    </section>
+
+    <section class="system-section" id="system" aria-labelledby="system-title">
+      <div class="system-intro">
+        <p class="section-label">Операционный контур</p>
+        <h2 id="system-title">Не ещё один отчёт<br />Рабочая смена</h2>
+        <p>Событие становится задачей, задача получает владельца, риск не теряется в переписке, а решение остаётся в журнале</p>
+      </div>
+      <div class="signal-route" aria-label="Путь операционного сигнала">
+        <div class="route-line" aria-hidden="true"><i></i></div>
+        <article><span>Сигнал</span><b>09:17</b><h3>Холодильная витрина выше нормы</h3><p>Южная · торговый зал</p></article>
+        <article><span>Решение</span><b>09:19</b><h3>Назначен техник и резервная зона</h3><p>Владелец · Антон Л.</p></article>
+        <article><span>Контроль</span><b>09:36</b><h3>Температура вернулась к 4°C</h3><p>Закрыто с подтверждением</p></article>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing" aria-labelledby="pricing-title">
+      <div class="pricing-copy">
+        <p class="section-label">Тариф без таблицы из мелкого текста</p>
+        <h2 id="pricing-title">Соберите<br />свой контур</h2>
+        <p>Меняйте размер команды и число площадок. Итог пересчитывается сразу</p>
+      </div>
+      <form class="price-console" data-price-form>
+        <div class="price-row">
+          <label for="team-size">Сотрудники <output for="team-size" data-team-output>45</output></label>
+          <input id="team-size" type="range" min="10" max="200" step="5" value="45" />
+          <div><span>10</span><span>200</span></div>
+        </div>
+        <div class="price-row">
+          <label for="location-size">Площадки <output for="location-size" data-location-output>8</output></label>
+          <input id="location-size" type="range" min="1" max="40" step="1" value="8" />
+          <div><span>1</span><span>40</span></div>
+        </div>
+        <fieldset class="billing-switch">
+          <legend>Оплата</legend>
+          <label><input type="radio" name="billing" value="month" checked /><span>Помесячно</span></label>
+          <label><input type="radio" name="billing" value="year" /><span>За год <b>−18%</b></span></label>
+        </fieldset>
+        <div class="price-total" aria-live="polite">
+          <span>Итого для команды</span>
+          <strong data-price-output>49 900 ₽</strong>
+          <small data-price-note>в месяц · запуск включён</small>
+        </div>
+        <button class="primary-action" type="button" data-open-onboarding>Настроить рабочую смену </button>
+      </form>
+    </section>
+
+    <section class="closing-section" aria-labelledby="closing-title">
+      <p class="section-label">PULSE OPS / самостоятельный продуктовый кейс</p>
+      <h2 id="closing-title">Сначала увидеть<br />Потом решить</h2>
+      <button class="closing-button" type="button" data-open-demo><span>Открыть кабинет</span><i data-lucide="arrow-right" aria-hidden="true"></i></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#top"><span class="brand-signal" aria-hidden="true"><i></i><i></i><i></i></span><span><b>PULSE</b><small>OPS</small></span></a>
+    <p>Операционная платформа · продуктовый концепт · 2026</p>
+    <a href="../../">Вернуться в портфолио </a>
+  </footer>
+
+  <section class="app-shell" data-app-shell aria-label="Демонстрационный рабочий кабинет" aria-hidden="true">
+    <aside class="app-sidebar">
+      <button class="app-brand" type="button" data-exit-app aria-label="Вернуться на сайт"><span class="brand-signal"><i></i><i></i><i></i></span><b>P</b></button>
+      <nav aria-label="Разделы кабинета">
+        <button class="is-active" type="button" data-app-view="overview" aria-label="Обзор"><i data-lucide="layout-dashboard"></i><span>Обзор</span></button>
+        <button type="button" data-app-view="queue" aria-label="Задачи"><i data-lucide="list-checks"></i><span>Задачи</span></button>
+        <button type="button" data-app-view="risks" aria-label="Риски"><i data-lucide="triangle-alert"></i><span>Риски</span><b data-risk-badge>4</b></button>
+        <button type="button" data-app-view="activity" aria-label="Журнал"><i data-lucide="history"></i><span>Журнал</span></button>
+      </nav>
+      <button class="sidebar-user" type="button" aria-label="Профиль пользователя"><span>ЕА</span><i data-lucide="chevrons-up-down"></i></button>
+    </aside>
+
+    <div class="app-workspace">
+      <header class="app-header">
+        <div><p data-workspace-label>Москва · 12 площадок</p><h1 data-workspace-title>Операционная смена</h1></div>
+        <div class="app-header-actions">
+          <label class="app-search"><i data-lucide="search"></i><input type="search" placeholder="Найти задачу" data-task-search /></label>
+          <button class="icon-button" type="button" aria-label="Уведомления"><i data-lucide="bell"></i><span></span></button>
+          <div class="app-live"><i></i><span>Live</span><time data-app-clock>09:41:26</time></div>
+          <button class="exit-button" type="button" data-exit-app>Выйти <i data-lucide="x"></i></button>
+        </div>
+      </header>
+
+      <main class="dashboard" data-dashboard>
+        <div class="loading-state" data-loading-state><span></span><p>Собираем смену</p></div>
+
+        <section class="metric-strip" aria-label="Ключевые показатели">
+          <article><span>Выполнение</span><strong>92%</strong><small class="is-positive">+6% к прошлой смене</small></article>
+          <article><span>В работе</span><strong data-open-count>37</strong><small>из 64 задач</small></article>
+          <article><span>Под риском</span><strong class="is-coral" data-risk-count>4</strong><small>2 требуют решения</small></article>
+          <article><span>Среднее время</span><strong>18м</strong><small class="is-positive">−4 мин</small></article>
+        </section>
+
+        <section class="pulse-chart" aria-labelledby="chart-title">
+          <div class="panel-head"><div><p>Ритм смены</p><h2 id="chart-title">Нагрузка по часам</h2></div><div class="chart-legend"><span><i></i>Задачи</span><span><i></i>Риски</span></div></div>
+          <div class="chart-stage">
+            <svg viewBox="0 0 760 210" role="img" aria-label="График задач и рисков с 8 до 20 часов" preserveAspectRatio="none">
+              <g class="chart-grid"><path d="M0 35H760M0 90H760M0 145H760M0 200H760" /></g>
+              <path class="chart-area" d="M0 166 C55 150,76 128,126 138 S207 85,260 104 S351 42,402 72 S493 45,540 95 S632 112,760 56 L760 200 L0 200 Z" />
+              <path class="chart-line" d="M0 166 C55 150,76 128,126 138 S207 85,260 104 S351 42,402 72 S493 45,540 95 S632 112,760 56" />
+              <path class="risk-line" d="M0 190 C95 178,145 188,210 164 S315 182,378 145 S493 173,560 151 S670 166,760 127" />
+            </svg>
+            <div class="chart-axis"><span>08</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span><span>20</span></div>
+          </div>
+        </section>
+
+        <section class="task-panel" aria-labelledby="queue-title">
+          <div class="panel-head task-head">
+            <div><p>Очередь</p><h2 id="queue-title">Требуют внимания</h2></div>
+            <div class="filter-group" role="group" aria-label="Фильтр задач">
+              <button class="is-active" type="button" data-filter="all">Все</button>
+              <button type="button" data-filter="risk">Риски</button>
+              <button type="button" data-filter="overdue">Просрочено</button>
+            </div>
+          </div>
+          <div class="task-table" role="table" aria-label="Операционные задачи">
+            <div class="task-row task-row-head" role="row"><span>Задача</span><span>Площадка</span><span>Владелец</span><span>Срок</span><span>Статус</span></div>
+            <button class="task-row" type="button" role="row" data-task="temperature" data-kind="risk" data-title="Температура витрины выше нормы">
+              <span><i class="severity severity-high"></i><b>Температура витрины выше нормы</b><small>OPS-1842</small></span><span>Южная</span><span class="owner"><i>АЛ</i>Антон Л.</span><span class="deadline is-overdue">−12 мин</span><span><em class="status status-risk">Риск</em><i data-lucide="chevron-right"></i></span>
+            </button>
+            <button class="task-row" type="button" role="row" data-task="delivery" data-kind="overdue" data-title="Поставка задерживается на 38 минут">
+              <span><i class="severity severity-medium"></i><b>Поставка задерживается на 38 минут</b><small>OPS-1839</small></span><span>Речной</span><span class="owner"><i>МК</i>Мария К.</span><span class="deadline is-overdue">−08 мин</span><span><em class="status status-work">В работе</em><i data-lucide="chevron-right"></i></span>
+            </button>
+            <button class="task-row" type="button" role="row" data-task="shift" data-kind="risk" data-title="Не закрыта позиция вечерней смены">
+              <span><i class="severity severity-medium"></i><b>Не закрыта позиция вечерней смены</b><small>OPS-1834</small></span><span>Сокол</span><span class="owner"><i>ЕС</i>Елена С.</span><span>01:24</span><span><em class="status status-risk">Риск</em><i data-lucide="chevron-right"></i></span>
+            </button>
+            <button class="task-row" type="button" role="row" data-task="checklist" data-kind="normal" data-title="Подтвердить чек-лист открытия">
+              <span><i class="severity severity-low"></i><b>Подтвердить чек-лист открытия</b><small>OPS-1828</small></span><span>Центр</span><span class="owner"><i>ДВ</i>Денис В.</span><span>02:10</span><span><em class="status status-new">Новая</em><i data-lucide="chevron-right"></i></span>
+            </button>
+          </div>
+          <div class="empty-state" data-empty-state hidden><i data-lucide="list-filter"></i><h3>В этой выборке спокойно</h3><p>Смените фильтр или поисковый запрос</p><button type="button" data-reset-filters>Показать все задачи</button></div>
+        </section>
+
+        <aside class="activity-panel" aria-labelledby="activity-title">
+          <div class="panel-head"><div><p>Live</p><h2 id="activity-title">Журнал смены</h2></div><button class="icon-button" type="button" aria-label="Настроить журнал"><i data-lucide="sliders-horizontal"></i></button></div>
+          <ol data-activity-log>
+            <li><i class="is-coral"></i><div><b>Риск обнаружен</b><p>Южная · витрина №4</p><time>09:17</time></div></li>
+            <li><i class="is-blue"></i><div><b>Назначен владелец</b><p>Антон Л. принял задачу</p><time>09:19</time></div></li>
+            <li><i class="is-yellow"></i><div><b>Срок поставки изменён</b><p>Речной · +38 минут</p><time>09:32</time></div></li>
+            <li><i class="is-green"></i><div><b>Открытие завершено</b><p>Сокол · 18/18 пунктов</p><time>09:38</time></div></li>
+          </ol>
+        </aside>
+      </main>
+    </div>
+  </section>
+
+  <dialog class="onboarding" data-onboarding aria-labelledby="onboarding-title">
+    <form method="dialog" data-onboarding-form>
+      <header><div class="brand"><span class="brand-signal"><i></i><i></i><i></i></span><span><b>PULSE</b><small>OPS</small></span></div><button class="icon-button" type="button" data-close-onboarding aria-label="Закрыть"><i data-lucide="x"></i></button></header>
+      <div class="onboarding-progress" aria-hidden="true"><i data-onboarding-progress></i></div>
+
+      <section class="onboarding-step is-active" data-step="0">
+        <p class="step-label">Шаг 1 из 3 · Контур</p><h2 id="onboarding-title">Что держим<br />в ритме?</h2><p>Выбор меняет стартовую конфигурацию кабинета</p>
+        <div class="option-list" role="radiogroup" aria-label="Тип операций">
+          <label><input type="radio" name="operation" value="Сеть площадок" checked /><span><i data-lucide="store"></i><b>Сеть площадок</b><small>Ритейл, сервис, филиалы</small></span></label>
+          <label><input type="radio" name="operation" value="Выездные команды" /><span><i data-lucide="truck"></i><b>Выездные команды</b><small>Монтаж, ремонт, доставка</small></span></label>
+          <label><input type="radio" name="operation" value="Производство" /><span><i data-lucide="factory"></i><b>Производство</b><small>Смены, линии, обслуживание</small></span></label>
+        </div>
+      </section>
+
+      <section class="onboarding-step" data-step="1">
+        <p class="step-label">Шаг 2 из 3 · Масштаб</p><h2>Сколько людей<br />в смене?</h2><p>Подготовим плотность данных и правила эскалации</p>
+        <div class="number-control"><button type="button" data-team-change="-5" aria-label="Уменьшить команду"><i data-lucide="minus"></i></button><output data-onboarding-team>45</output><button type="button" data-team-change="5" aria-label="Увеличить команду"><i data-lucide="plus"></i></button><span>сотрудников</span></div>
+        <label class="location-select">Площадки<select name="locations"><option value="4">4 площадки</option><option value="8" selected>8 площадок</option><option value="12">12 площадок</option><option value="24">24 площадки</option></select><i data-lucide="chevron-down"></i></label>
+      </section>
+
+      <section class="onboarding-step" data-step="2">
+        <p class="step-label">Шаг 3 из 3 · Сигнал</p><h2>Что нельзя<br />пропустить?</h2><p>Выберите приоритет. Его можно изменить позже</p>
+        <div class="priority-list">
+          <label><input type="checkbox" name="priority" value="Сроки" checked /><span><i data-lucide="timer"></i><b>Сроки и просрочки</b><small>Предупреждать за 30 минут</small></span></label>
+          <label><input type="checkbox" name="priority" value="Качество" checked /><span><i data-lucide="badge-check"></i><b>Качество и чек-листы</b><small>Требовать подтверждение</small></span></label>
+          <label><input type="checkbox" name="priority" value="Ресурсы" /><span><i data-lucide="users"></i><b>Люди и ресурсы</b><small>Следить за загрузкой</small></span></label>
+        </div>
+      </section>
+
+      <footer><button class="back-button" type="button" data-onboarding-back disabled><i data-lucide="arrow-left"></i> Назад</button><button class="primary-action" type="button" data-onboarding-next>Дальше <i data-lucide="arrow-right"></i></button></footer>
+    </form>
+  </dialog>
+
+  <aside class="risk-drawer" data-risk-drawer aria-hidden="true" aria-labelledby="risk-title">
+    <header><div><p>OPS-1842 · высокий приоритет</p><h2 id="risk-title" data-risk-title>Температура витрины выше нормы</h2></div><button class="icon-button" type="button" data-close-risk aria-label="Закрыть"><i data-lucide="x"></i></button></header>
+    <div class="risk-summary"><div><span>Площадка</span><b data-risk-location>Южная</b></div><div><span>Владелец</span><b data-risk-owner>Антон Л.</b></div><div><span>Срок</span><b class="is-coral">12 минут назад</b></div></div>
+    <section><p class="drawer-label">Что произошло</p><p>Датчик витрины №4 передал 12°C вместо допустимых 2-6°C. Товар перенесён в резервную зону</p></section>
+    <section><p class="drawer-label">Статус решения</p><div class="status-control" role="group" aria-label="Статус задачи"><button class="is-active" type="button" data-risk-status="risk">Риск</button><button type="button" data-risk-status="work">В работе</button><button type="button" data-risk-status="resolved">Решено</button></div></section>
+    <section><p class="drawer-label">Канал подтверждения</p><div class="channel-check" data-channel-check><span><i data-lucide="radio"></i><b>Датчик / Южная-04</b><small>Последний сигнал 09:17</small></span><button type="button" data-check-channel>Проверить</button></div><div class="inline-message" data-channel-message hidden></div></section>
+    <footer><button class="secondary-action" type="button" data-close-risk>Закрыть</button><button class="primary-action" type="button" data-save-risk>Сохранить решение <i data-lucide="check"></i></button></footer>
+  </aside>
+  <button class="drawer-backdrop" type="button" data-close-risk aria-label="Закрыть карточку риска" hidden></button>
+
+  <div class="toast" data-toast role="status" aria-live="polite"><i data-lucide="check-circle-2"></i><span>Решение сохранено</span></div>
+
+  <script src="/portfolio/vendor/lucide.min.js"></script>
+  <script src="/portfolio/vendor/gsap.min.js"></script>
+  <script src="/portfolio/demos/catalog-pulse-ops/app.js"></script>
+</body>
+</html>
