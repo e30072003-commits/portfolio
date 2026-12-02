@@ -1,0 +1,49 @@
+:root {
+  color-scheme: light;
+  --paper: #f5f2e9;
+  --ink: #172f28;
+  --muted: #465e53;
+  --rule: #a7b3a5;
+  color: var(--ink);
+  background: var(--paper);
+  font: 16px/1.5 Onest, Arial, sans-serif;
+}
+* { box-sizing: border-box }
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  margin: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding-inline: clamp(20px, 6vw, 100px);
+}
+a { color: inherit; text-decoration: none }
+a:focus-visible { outline: 3px solid #99502f; outline-offset: 4px }
+header, footer { display: flex; align-items: center; gap: 16px; }
+header { justify-content: space-between; padding-block: 18px; border-bottom: 1px solid var(--rule) }
+.brand, .back { display: inline-flex; align-items: center; min-height: 44px }
+.brand { gap: 10px; font-size: 19px; font-weight: 650 }
+.back { color: var(--muted); font-size: 15px }
+main { align-self: center; padding-block: clamp(48px, 10vh, 120px); margin-inline: auto; width: min(100%, 660px) }
+#details { display: none }
+#details:target { display: block }
+#details:target ~ #registration { display: none }
+.eyebrow { color: var(--muted); font-weight: 550; margin: 0 0 16px }
+h1 { font: 500 clamp(43px, 7vw, 84px)/1.04 'STIX Two Text', Georgia, serif; letter-spacing: -.045em; margin: 0 }
+.intro { font-size: clamp(18px, 2.4vw, 23px); line-height: 1.48; margin: 20px 0 30px; max-width: 46ch }
+.actions { display: flex; flex-wrap: wrap; gap: 10px }
+.actions a { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; padding: 12px 20px; border: 1px solid var(--ink); border-radius: 6px; font-weight: 550; text-align: center }
+.primary { color: #fff; background: var(--ink) }
+footer { color: var(--muted); border-top: 1px solid var(--rule); padding-block: 14px; flex-wrap: wrap }
+footer a { color: var(--ink); display: inline-flex; align-items: center; min-height: 44px; font-weight: 550 }
+@media (hover: hover) {
+  .primary:hover { background: #294d3f }
+  .secondary:hover { background: #e4e9dc }
+  .back:hover, footer a:hover { color: #825034 }
+}
+@media (max-width: 540px) {
+  .actions { display: grid }
+  .actions a { width: 100% }
+  header { padding-block: 11px }
+  footer { gap: 10px }
+}

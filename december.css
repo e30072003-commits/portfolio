@@ -18,6 +18,13 @@
 .slide-feature-art img:last-child{width:71%;right:2%;bottom:4%;transform:rotate(5deg)}
 .slide-feature-link:focus-visible{outline:3px solid var(--green)}
 .case-heading .write[hidden],.case-bottom [hidden]{display:none}
+.case-demo-options{display:contents}
+.case-demo-options:has(#case-demo-alternative:not([hidden])){display:flex;flex-flow:row wrap;gap:12px;align-items:center}
+.case-demo-options #case-demo-alternative{background:transparent;color:var(--ink);border:1px solid currentColor;box-shadow:none}
+@media(max-width:760px){
+  .case-demo-options:has(#case-demo-alternative:not([hidden])){margin-top:20px;gap:10px}
+  .case-demo-options:has(#case-demo-alternative:not([hidden])) .write{margin-top:0}
+}
 .case-heading .write{white-space:nowrap;align-self:center}
 .case-bottom{flex-wrap:wrap}
 @media(max-width:760px){
